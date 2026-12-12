@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "3d",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem transiciona de recortes contemplativos e memórias nostálgicas para uma escala colossal de conflito e destruição. A paleta oscila fria nos momentos de introspecção e quente nos confrontos, sublinhando o fardo do protagonista.",
+  "regras": [
+    "Alternar planos fechados de olhos e expressões melancólicas com panorâmicas velozes de multidões ou exércitos.",
+    "Inserir inserções gráficas abstratas de DNA ou estruturas celulares entre os blocos dramáticos.",
+    "Utilizar travellings lineares de costas acompanhando personagens em caminhada para construir isolamento.",
+    "Aplicar cortes rítmicos secos em desfoques de lente e flares intensos nos momentos de virada musical.",
+    "Encerramento com silhuetas grupais estáticas recortadas contra um horizonte crepuscular."
+  ]
+}

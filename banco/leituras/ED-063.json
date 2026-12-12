@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "estilizado-retro",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "colagem-grafica",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento utiliza uma estética de colagem com texturas de papel e recortes felinos para criar um respiro nostálgico e lúdico após a tensão do episódio. A atmosfera equilibra um tom intimista e leve através de transições gráficas suaves e paleta contida.",
+  "regras": [
+    "Usar texturas de papel kraft e recortes estilizados em 2.5D para compor os planos de fundo e personagens.",
+    "Manter a paleta de cores restrita a três tons predominantes com variações de saturação por camada.",
+    "Aplicar animação simplificada em dois e três quadros por segundo para enfatizar o aspecto artesanal de livro ilustrado.",
+    "Dispor os créditos tipográficos em blocos estáticos integrados nas margens inferiores ou centrais do quadro.",
+    "Utilizar transições por corte seco ou rimas de formato visual entre cenas para manter a fluidez sem movimento de câmera complexo."
+  ]
+}

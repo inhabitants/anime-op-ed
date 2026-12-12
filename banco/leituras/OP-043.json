@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "silhueta-grafica",
+    "paleta_regra": "alto-contraste-neon",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "final",
+    "papel_elenco": "solo"
+  },
+  "tese": "A abertura transmite uma estética urbana caótica e de alta velocidade através de cores primárias contrastantes e transições agressivas em glitch. O protagonista se desloca em fundos minimalistas e estridentes, sugerindo uma narrativa de rebeldia urbana implacável.",
+  "regras": [
+    "Usar fundo amarelo liso com silhuetas chapadas e silhueta do personagem recortada em primeiro plano em tom contrastante.",
+    "Aplicar blocos tipográficos dinâmicos e inclinados que cortam a tela de ponta a ponta sobre fundos estroboscópicos.",
+    "Intercalar cenas de caminhada estática lateral com cortes rápidos de ação rítmica sincronizados com o beat da música.",
+    "Inserir efeitos de glitch, scanlines e distorção digital agressiva nas transições entre blocos de animação e créditos.",
+    "Construir a seção de créditos com listas extensas de staff divididas em colunas tipográficas monumentais que ocupam o enquadramento inteiro."
+  ]
+}

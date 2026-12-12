@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "caminhada-loop",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento estabelece um tom contemplativo e melancólico por meio de uma estética minimalista e espaçada. A progressão visual convida à reflexão intimista após o clímax dramático do episódio.",
+  "regras": [
+    "Manter câmera fixa ou com panorâmicas lentas de baixa complexidade em 2s",
+    "Aplicar paleta de tons reduzidos com foco em azul noturno e acentos brancos",
+    "Posicionar os créditos tipográficos de forma fixa na lateral ou em blocos limpos",
+    "Utilizar loops de caminhada ou rotação de objetos simbólicos como fio condutor",
+    "Preservar corpos estáticos e contidos com animação econômica"
+  ]
+}

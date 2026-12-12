@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "fantasia-epica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "silhueta-chapada",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento constrói uma atmosfera solene e intimista através de silhuetas dramáticas e trocas simbólicas em molduras ornamentadas. A paleta transita de contraluzes minimalistas para cenários azulados de castelos celestes, funcionando como respiro contemplativo.",
+  "regras": [
+    "Utilizar molduras ornamentadas ou janelas em contraluz recortadas sobre fundos limpos.",
+    "Alternar planos estáticos em silhueta preta com animações cel tradicionais fluidas de figurino.",
+    "Empregar paletas bicolores contrastantes por seção narrativa (azul profundo versus branco e rosa).",
+    "Manter a câmera travada em take fixo com foco no gesto corporal contido.",
+    "Integrar tarjas tipográficas laterais fixas sem sobreposição excessiva aos elementos principais."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "3d",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "acao-pesada",
+    "dispositivo_ed": "abstrato-simbolico",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento constrói uma atmosfera de claustrofobia psicológica através de montagens oníricas e surrealistas. A direção utiliza recortes gráficos e texturas mistas para manter o espectador em um estado contínuo de tensão desconfortável após o episódio.",
+  "regras": [
+    "Manter fundos minimalistas ou espaços limpos contrastando com figuras geométricas surreais em movimento constante",
+    "Aplicar texturas mistas e recortes estáticos sobrepostos a animações em looping de curta duração",
+    "Utilizar paletas monocromáticas com acentos cromáticos súbitos para marcar transições de ritmo",
+    "Preservar movimentos corporais contidos e repetitivos que remetam a um estado de transe ou pesadelo",
+    "Integrar os créditos de forma discreta na base do quadro sem interferir na leitura do cenário abstrato"
+  ]
+}

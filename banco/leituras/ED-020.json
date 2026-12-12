@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento estabelece uma transição sombria e introspectiva, alternando entre retratos estáticos de personagens e composições em grupo que reforçam a dinâmica relacional após o episódio.",
+  "regras": [
+    "Uso de planos estáticos centralizados com fundos texturizados monocromáticos para retratos individuais.",
+    "Transições rápidas de corte seco alinhadas a acentos rítmicos na trilha sonora.",
+    "Apresentação de créditos tipográficos com fontes serifadas e dimensionamento variável dispostos nas laterais.",
+    "Composição de grupo com alinhamento frontal frontal e hierarquia visual por escala de personagens.",
+    "Inclusão de vinhetas de transição compostas por camadas gráficas sobrepostas e geometrias luminosas."
+  ]
+}

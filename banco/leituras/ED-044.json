@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "slice-of-life",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento constrói uma atmosfera lúdica e acolhedora, utilizando vinhetas suaves com paleta pastel para suavizar o impacto dramático do episódio e oferecer um momento de respiro afetuoso. A direção aposta em ritmo constante, traço limpo e cenários imaginativos para reforçar a sensação de leveza e conforto.",
+  "regras": [
+    "Manter paleta de tons pastéis contínua por todo o encerramento sem variações bruscas de saturação",
+    "Utilizar animação em 2s com movimentos de câmera contidos e foco na expressividade sutil dos personagens",
+    "Integrar os créditos tipográficos diretamente ao cenário de forma fluida e legível sem sobreposição agressiva",
+    "Empregar um dispositivo visual único como fio condutor narrativo para unir vinhetas cotidianas e oníricas",
+    "Evitar cortes rápidos ou transições complexas mantendo a fluidez visual típica de encerramentos focados em personagens"
+  ]
+}

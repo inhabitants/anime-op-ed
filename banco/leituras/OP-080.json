@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "abertura-seca",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A abertura transmite uma atmosfera urbana sombria e urbana, misturando estática e silhuetas que sugerem segredos e estranheza. A montagem fragmentada constrói uma narrativa psicológica sobre identidades fragmentadas na noite.",
+  "regras": [
+    "Utilizar transições de rima de forma conectando silhuetas em alto contraste com cenas de tráfego noturno",
+    "Empregar paleta predominantemente monocromática com texturas granuladas e sobreposição de tipografia corporativa",
+    "Alternar takes estáticos de personagens com inserções breves de objetos abstratos em movimento",
+    "Aplicar cortes secos acelerados no pré-refrão para intensificar o ritmo visual antes do clímax",
+    "Manter a câmera fixa ou com pan lento e controlado em ambientes escuros para gerar tensão constante"
+  ]
+}

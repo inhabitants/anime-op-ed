@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "slice-of-life",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "colagem-grafica",
+    "integracao_creditos": "blocos-fade",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "Este encerramento constrói um clima pop urbano vibrante, equilibrando a leveza descontraída dos personagens com um tom editorial de revista de moda.",
+  "regras": [
+    "Usar fundos texturizados que mimetizam capas de publicações impressas para estruturar a transição das cenas.",
+    "Manter paleta de cores restrita por setor para unificar personagens com identidades visuais distintas.",
+    "Intercalar animações estáticas de dança em loops curtos com takes dinâmicos de ações rápidas.",
+    "Sobrepor créditos com tipografia limpa em caixas de texto integradas nas bordas do enquadramento.",
+    "Empregar transições secas baseadas em cortes rítmicos que acompanham a pulsação da faixa musical."
+  ]
+}

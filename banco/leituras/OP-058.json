@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "final",
+    "papel_elenco": "solo"
+  },
+  "tese": "A montagem fragmentada e de alto contraste transmite uma narrativa de vingança implacável em um submundo urbano corrompido. O uso de silhuetas e cortes secos reflete a perda de identidade e a tensão psicológica do protagonista.",
+  "regras": [
+    "Utilizar paleta de cores dessaturada com forte predominância de tons cinzas, azuis escuros e marrons para ambientação noir.",
+    "Empregar transições rápidas e cortes secos sincronizados com a percussão antes do refrão.",
+    "Inserir frames estáticos com efeito de revelação por luz para memórias do passado.",
+    "Manter o personagem principal isolado visualmente do restante do elenco em grande parte dos enquadramentos.",
+    "Aplicar tipografia corporativa de alto contraste em caixa alta para os créditos e logotipo final."
+  ]
+}

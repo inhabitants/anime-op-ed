@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "parada-musical",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A abertura transmite um ambiente de jogos mentais de alta tensão por meio de sobreposições surreais de frutas e cartas de baralho. O tom psicológico é reforçado pelo contraste dramático entre fundos escuros e personagens estáticos ou intensamente expressivos.",
+  "regras": [
+    "Sobrepor elementos gráficos surreais flutuantes e vetoriais sobre fundos noturnos escuros com partículas",
+    "Utilizar transições rítmicas com cortes rápidos baseados em batidas fortes da música",
+    "Incorporar composições geométricas e simétricas com personagens alinhados em banquetas ou tabuleiros",
+    "Aplicar paleta de cores dominante em vermelho, azul escuro e branco com forte contraste",
+    "Sincronizar a aparição de close-ups de rostos expressivos e olhares penetrantes com pausas na trilha"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento estabelece um respiro contemplativo e melancólico ao contrapor a dureza do episódio a vinhetas líricas e estáticas da rotina. A atmosfera poética conduz o espectador por memórias fragmentadas e texturas analógicas que suavizam o impacto dramático.",
+  "regras": [
+    "Dividir a tela em faixas assimétricas isolando a animação tradicional de fundos fotográficos ou texturas estáticas",
+    "Aplicar paletas de cores temáticas por seção correspondentes a estações do ano ou estados emocionais",
+    "Utilizar animação contida de personagens em loops lentos de 2s ou 3s para gerar clima de contemplação",
+    "Posicionar os créditos de texto de forma estática nas margens laterais ou barras dedicadas para evitar poluição visual",
+    "Alternar cortes rápidos entre ilustrações texturizadas e cenas de personagem em cel tradicional minimalista"
+  ]
+}

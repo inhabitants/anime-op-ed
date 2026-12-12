@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "slice-of-life",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói uma atmosfera leve e acolhedora de cotidiano escolar, funcionando como um respiro afetuoso após a tensão do episódio. A simplicidade visual foca na expressividade contida dos traços e na repetição rítmica.",
+  "regras": [
+    "Manter fundo monocromático plano com variação sutil de tom por seção.",
+    "Utilizar traços minimalistas em preto e branco sobre base de cor chapada.",
+    "Aplicar animação cíclica em loop para os passos e pequenos gestos dos personagens.",
+    "Inserir ícones gráficos flutuantes sincronizados com o ritmo da trilha sonora.",
+    "Dispor a tipografia de créditos integrada diretamente às áreas livres da composição."
+  ]
+}

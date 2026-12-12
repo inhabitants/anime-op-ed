@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "aquarela-nanquim",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "livro-ilustrado",
+    "integracao_creditos": "rolagem-vertical",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "A animação estabelece um clima melancólico e contemplativo através da estética de livro de contos infantis sombrios. Ela propõe uma reflexão distanciada sobre a jornada solitária dos personagens após a tensão do episódio.",
+  "regras": [
+    "Utilizar ilustrações estilo livro infantil sombrio com textura de aquarela e nanquim em todo o encerramento",
+    "Aplicar rolagem vertical contínua de créditos em tipografia branca sobre a lateral esquerda e o fundo escuro",
+    "Manter o ritmo de câmera calmo com panorâmicas lentas e transições suaves entre as páginas ilustradas",
+    "Preservar uma paleta de cores dessaturada e fria com predominância de tons terrosos, cinzas e roxos",
+    "Conduzir a narrativa visual de forma linear acompanhando a movimentação do personagem na paisagem"
+  ]
+}

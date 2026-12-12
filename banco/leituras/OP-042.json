@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A abertura transmite um universo gótico urbano de ação frenética onde duplas de personagens combatem ameaças sobrenaturais em ritmo acelerado. A montagem dinâmica contrasta o cotidiano descontraído do grupo com sequências intensas de batalha e transformações corporais.",
+  "regras": [
+    "Usar transições de corte seco rítmico sincronizadas com o grave da bateria.",
+    "Alternar planos panorâmicos tortos da cidade com primeiros planos expressivos dos personagens.",
+    "Inserir quebras visuais em colagem monocromática para destacar antagonistas principais.",
+    "Acelerar o eixo de movimento da câmera horizontalmente nas cenas de corrida em grupo.",
+    "Aplicar tipografia dourada com efeito de brilho em chamas na revelação inicial do título."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "caminhada-loop",
+    "integracao_creditos": "rolagem-vertical",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento propõe uma atmosfera densa e introspectiva ao focar em um ciclo contínuo de marcha sobre um plano escuro. A progressão visual mantém a atenção na silhueta do personagem enquanto elementos materiais entram em cena de forma cadenciada.",
+  "regras": [
+    "Manter câmera estática em plongée fechada sobre as pernas em movimento contínuo",
+    "Inserir objetos materiais pontuais na cena em tempos regulares de quadros",
+    "Fixar blocos tipográficos de créditos verticais à esquerda com transparência constante",
+    "Utilizar paleta de tons frios e azulados com mínimo contraste de iluminação direcional",
+    "Concluir o ciclo com revelação parcial do design de personagem em plano estático"
+  ]
+}

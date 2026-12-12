@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "fantasia-epica",
+    "tecnica_base": "aquarela-nanquim",
+    "paleta_regra": "naturalista",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "still-e-pan",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "livro-ilustrado",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "micro-historia"
+  },
+  "tese": "O encerramento utiliza a estética de um diário ilustrado em aquarela para refletir o peso e a cumplicidade de uma jornada épica após o episódio. A cadência suave e contemplativa reconstrói o percurso dos aventureiros em um tom melancólico e acolhedor.",
+  "regras": [
+    "Adotar estilo visual de livro de ilustrações ou aquarela artesanal emoldurada para o encerramento.",
+    "Manter movimentação de câmera predominantemente estática ou em panorâmicas lentas de pan e zoom.",
+    "Posicionar os créditos tipográficos em colunas laterais fixas ou áreas de respiro fora da ilustração central.",
+    "Utilizar paleta de cores terrosas e naturais que remetem a manuscritos antigos e pergaminhos.",
+    "Sincronizar a transição de quadros com pausas instrumentais suaves para reforçar o clima contemplativo."
+  ]
+}

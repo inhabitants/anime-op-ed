@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "abstrato-simbolico",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento constrói uma atmosfera solene e introspectiva ao contrapor fragmentos estáticos e o fluxo contínuo do tempo. Estabelece um foco melancólico na personagem imersa em escuridão e tons frios.",
+  "regras": [
+    "Manter paleta de cores restrita a tons monocromáticos com acento pontual de azul para focar na atmosfera.",
+    "Utilizar dispositivo visual central, como uma ampulheta ou relógio, que se desfragmenta em sincronia com o ritmo.",
+    "Garantir movimento de câmera contido e focado em stills ou takes calmos em vez de ação exagerada.",
+    "Integrar os créditos de forma sutil e fluida dentro do quadro sem sobrecarregar a composição visual.",
+    "Manter o personagem principal em estados de isolamento estático ou corpo contido ao longo do encerramento."
+  ]
+}

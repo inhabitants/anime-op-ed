@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "estilizado-retro",
+    "tecnica_base": "3d-hibrido",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "caminhada-loop",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "acao-pesada",
+    "dispositivo_ed": "caminhada-loop",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento constrói uma atmosfera urbana distópica através de uma longa travessia em loop lateral por cenários texturizados. A transição para ilustrações estáticas com partículas e luz focal funciona como respiro final para a tensão do episódio.",
+  "regras": [
+    "Manter o plano de fundo em rolagem lateral contínua (loop) com variação de paleta por setores de cor",
+    "Utilizar personagens com rigidez controlada ou passos repetitivos em sincronia com o ritmo da percussão",
+    "Inserir quebras visuais abruptas em 3D ou colagem para transicionar blocos de cenografia",
+    "Posicionar a tipografia de créditos de forma limpa e discreta na faixa inferior do quadro",
+    "Concluir a sequência com um still detalhado em alta resolução acompanhado de efeitos de partículas"
+  ]
+}

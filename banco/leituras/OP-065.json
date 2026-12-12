@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem intercala o cotidiano austero com vislumbres celestes e rascunhos rudimentares, sugerindo uma busca intelectual implacável contra dogmas estabelecidos. O uso de objetos circulares e esféricos recorrentes materializa a obsessão pelo mapeamento do universo.",
+  "regras": [
+    "Iniciar com planos detalhe de olhos e piscadas sincronizadas com a batida inicial para gerar tensão dramática imediata.",
+    "Alternar cenas coloridas de alta definição com interlúdios monocromáticos em estilo de rascunho a carvão para pontuar passagens de tempo ou memória.",
+    "Utilizar travellings panorâmicos sob céus estrelados e noturnos para estabelecer a escala cósmica da jornada.",
+    "Inserir interações de toque em objetos portáteis (como esferas armilares ou livros) como eixo central de transição entre cortes.",
+    "Culminar em um plano final onde o protagonista contempla o vazio com um objeto na palma da mão, fechando o ciclo narrativo."
+  ]
+}

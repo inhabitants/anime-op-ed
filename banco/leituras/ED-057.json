@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "alto-contraste-neon",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "comodo-contra-mundo",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento constrói uma atmosfera urbana noturna e visceral, alternando entre momentos de calmaria de grupo e tensão violenta. Essa dualidade ressalta a camaradagem dos personagens centrais em meio a um submundo hostil e implacável.",
+  "regras": [
+    "Manter paleta urbana de neon contrastando com fundos escuros e texturas de tijolo ou metal.",
+    "Utilizar travellings lineares contínuos simulando a visão de um veículo em movimento ou caminhada subterrânea.",
+    "Inserir cortes rápidos para closes dramáticos de rostos em momentos de clímax musical.",
+    "Aplicar sobreposições de fumaça, luzes estroboscópicas e vinhetas de néon para texturizar o ambiente.",
+    "Manter a tipografia dos créditos limpa e alinhada na margem inferior do quadro sobre fundos escurecidos."
+  ]
+}

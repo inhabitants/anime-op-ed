@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "slice-of-life",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói uma atmosfera melancólica e contemplativa, usando tons pastéis suaves e chuva de pétalas estilizadas para acalmar a tensão emocional deixada pelo episódio. A transição gradual da monocromia para cores vivas espelha a restauração gradual da memória e da presença afetiva do grupo.",
+  "regras": [
+    "Usar fundos minimalistas texturizados com silhuetas repetitivas em loop para focar no personagem central imóvel.",
+    "Manter a paleta estritamente controlada em tons pastéis desbotados na primeira metade antes de abrir para cores saturadas.",
+    "Empregar transições de cena baseadas em elementos gráficos recorrentes que cortam o eixo da tela.",
+    "Posicionar os personagens principais sentados ou parados contra superfícies estáticas para acentuar a contemplação.",
+    "Sincronizar a mudança rítmica da animação com a entrada de novas camadas de cor e profundidade no cenário."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "aquarela-nanquim",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "abstrato-simbolico",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói uma atmosfera intimista e introspectiva, ancorando o espectador na interioridade da personagem após o turbilhão emocional do episódio. A transição de formas abstratas para um rosto centralizado intensifica o foco na vulnerabilidade psicológica.",
+  "regras": [
+    "Utilizar transições fluidas de formas abstratas (como manchas florais) que revelam gradualmente a figura humana central",
+    "Manter a paleta de cores restrita a tons pastéis de rosa, branco e vermelho para unificar visualmente todo o segmento",
+    "Empregar movimento de câmera contido com foco em micro-expressões estáticas (piscar de olhos e sutis mudanças faciais)",
+    "Integrar os créditos tipográficos de forma sutil diretamente na composição visual da cena sem sobreposição agressiva",
+    "Preservar um ritmo calmo em dois quadros (2s) predominantes para enfatizar o tom contemplativo e melancólico"
+  ]
+}

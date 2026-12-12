@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "caminhada-loop",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "caminhada-loop",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento estabelece uma atmosfera urbana fria e melancólica através de uma caminhada contínua sob luzes de postes. A paleta azulada e a sobriedade dos movimentos amplificam o isolamento dramático após a tensão do episódio.",
+  "regras": [
+    "Manter o fundo lateral em looping contínuo com deslocamento horizontal uniforme de cenários urbanos noturnos",
+    "Aplicar paleta de azuis escuros e cinzas com iluminação pontual em pontos focais específicos",
+    "Inserir blocos de créditos tipográficos alinhados na lateral com fontes limpas de alta legibilidade",
+    "Preservar a contenção de movimentos corporais estritamente naturalistas e repetitivos",
+    "Concluir o encerramento com a dissolução gradual dos personagens do quadro, restando apenas o cenário"
+  ]
+}

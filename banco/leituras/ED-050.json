@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "still-em-2s",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "micro-historia"
+  },
+  "tese": "O encerramento constrói uma atmosfera melancólica e introspectiva através de planos estáticos com acentos cromáticos focados nos olhos. A narrativa visual explora temas de luto e conexão familiar residual após os eventos principais do episódio.",
+  "regras": [
+    "Manter paleta de fundo fria e dessaturada com acento de cor primária saturada apenas em pontos focais específicos",
+    "Utilizar predominantemente takes estáticos longos intercalados com ciclos de caminhada em loop cadenciado",
+    "Integrar créditos tipográficos em áreas de respiro do enquadramento sem sobreposição direta em elementos dinâmicos",
+    "Aplicar sobreposição de texturas translúcidas ou vinhetas escuras para isolar a figura central no quadro",
+    "Empregar transições de corte seco rítmicas sincronizadas com batidas centrais do arranjo musical"
+  ]
+}

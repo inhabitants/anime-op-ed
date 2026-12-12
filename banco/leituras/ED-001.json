@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-10",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "still-animado",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "still-e-pan",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "still-em-2s",
+    "integracao_creditos": "blocos-fade",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "Sustenta um encerramento inteiro com imagens paradas em 2s e um único objeto atravessando as cenas como camada, trocando ação pesada por atmosfera contida e olhar final pra lente.",
+  "regras": [
+    "Alternar flashes curtos de detalhe (~0,5s) com holds longos de 2,5 a 5s mantendo a mediana em torno de 1,8s.",
+    "Manter a câmera quase parada (zoom lento 1,00 a 1,12 e tranco curto de 2 frames na troca de pose) sem depender de vídeo gerado.",
+    "Usar um elemento recortado atravessando os planos como camada pra amarrar começo, meio e fim.",
+    "Travar 96% da peça num único tom dominante com no máximo duas quebras de cor pontuais.",
+    "Cortar na fronteira de frase e energia da música sem forçar grade rígida de batida, encerrando com olhar direto pra lente."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "dupla"
+  },
+  "tese": "A montagem contrasta o cotidiano urbano realista com ameaças paranormais bizarras através de transições rápidas e paletas vibrantes. O ritmo frenético e os cortes em compasso comunicam um universo dinâmico de perigo constante e confronto direto.",
+  "regras": [
+    "Alternar planos estáticos de personagens com inserções rápidas de entidades surreais em cores saturadas para gerar tensão.",
+    "Utilizar transições de glitch e scanline VHS nas passagens de seção para pontuar quebras de realidade.",
+    "Aplicar tipografia pesada em blocos texturizados sobre fundos geométricos contrastantes nos créditos de staff.",
+    "Sincronizar cortes secos de câmera com as batidas fortes da percussão na virada para o refrão.",
+    "Empregar silhuetas chapadas e sobreposição de formas abstratas em dois tons como respiro visual entre cenas de ação."
+  ]
+}

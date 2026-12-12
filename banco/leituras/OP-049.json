@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "naturalista",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "solo"
+  },
+  "tese": "A montagem alterna paisagens abertas e closes melancólicos para expor a busca silenciosa de uma heroína marcada pela guerra por conexão emocional. A paleta sóbria e o ritmo pausado traduzem um mundo pós-conflito focado na reconstrução interna e na empatia.",
+  "regras": [
+    "Usar fundos pintados à mão com foco suave para dar profundidade dramática a closes nos personagens",
+    "Alternar planos estáticos de paisagem bucólica com momentos de alta carga dramática facial",
+    "Inserir texturas de rascunho ou manuscrito na tela preta antes da entrada das cenas principais",
+    "Manter o movimento de câmera lento e contemplativo, priorizando panorâmicas horizontais suaves",
+    "Posicionar o logotipo com tipografia serifada limpa sobreposta a fundos escuros e texturizados"
+  ]
+}

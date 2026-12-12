@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-10",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "alto-contraste-neon",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "espelho-dupla",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "corte-seco",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "dupla"
+  },
+  "tese": "Retrata a mente do protagonista como uma espiral psicótica onde o delírio de divindade desmorona em fragmentação estética, retícula pop e perda total de controle.",
+  "regras": [
+    "Usar retícula pop, scanline e inversão cromática ácida como linguagem principal de caos mental.",
+    "Acelerar cortes estroboscópicos curtíssimos sobre rostos em close sem precisar de coreografia corporal complexa.",
+    "Espelhar protagonista e antagonista em enquadramentos simétricos com cores opostas.",
+    "Quebrar a estabilidade com tremor de câmera e cortes secos em tempos fortes da bateria pesada.",
+    "Alternar closes extremos de olho/boca com planos gráficos chapados pra segurar intensidade em baixo custo."
+  ]
+}

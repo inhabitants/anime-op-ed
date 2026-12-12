@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A abertura utiliza tipografia caótica, texturas de papel envelhecido e ilustrações em traço rústico para transmitir a mente obsessiva e pessimista do protagonista. A montagem fragmentada constrói um ambiente sufocante onde o pessimismo e a ironia moldam a percepção do mundo ao redor.",
+  "regras": [
+    "Sobrepor blocos tipográficos verticais densos simulando páginas de literatura ou documentos antigos",
+    "Alternar fundos monocromáticos vibrantes com texturas de papel artesanal em transições rápidas",
+    "Incorporar rascunhos em traço solto e hachuras densas para transmitir instabilidade psicológica",
+    "Utilizar repetições geométricas e padrões circulares de personagens estáticos ao fundo",
+    "Aplicar cortes secos sincronizados estritamente com a percussão para acelerar o ritmo visual"
+  ]
+}

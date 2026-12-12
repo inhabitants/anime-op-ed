@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "abstrato-simbolico",
+    "integracao_creditos": "rolagem-vertical",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento constrói uma atmosfera de luto e vazio existencial por meio de contrastes severos entre luz e escuridão. A narrativa visual isola os personagens em silhuetas texturizadas, provocando reflexão melancólica imediata após o clímax do episódio.",
+  "regras": [
+    "Manter fundo preto absoluto com partículas de luz pontuais em baixa opacidade para simular profundidade estelar.",
+    "Utilizar traços de esboço branco em alto contraste para renderizar personagens, gerando contornos trêmulos e expressivos.",
+    "Aplicar rolagem vertical contínua para os créditos em tipografia limpa, centralizada sobre o fundo escuro.",
+    "Inserir transições de corte seco com inversão cromática para pontuar momentos de tensão dramática.",
+    "Restringir a paleta de cores primária a preto, branco e cinzas texturizados, evitando saturação excessiva."
+  ]
+}

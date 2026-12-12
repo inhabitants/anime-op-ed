@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-10",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "dupla"
+  },
+  "tese": "Contrasta a invasão biológica claustrofóbica e ácida com a busca de humanidade sob luz estourada, opondo confronto visceral ao alívio luminoso do fecho.",
+  "regras": [
+    "Separar a paleta estritamente por seção (vermelho/preto/verde ácido no confronto contra luz estourada/sépia no refrão).",
+    "Acelerar cortes até um close extremo circular (pupila) e usar a expansão desse elemento pra disparar título ou drop.",
+    "Inverter a orientação da arquitetura do cenário enquanto o personagem fica reto pra passar vertigem sem acrobacia corporal.",
+    "Usar dupla exposição estroboscópica de 2 a 4 quadros em retratos translúcidos durante percussão ultrarrápida.",
+    "Romper o tom no último plano cortando do escuro vertical claustrofóbico pra um plano aberto horizontal sob luz do meio-dia."
+  ]
+}

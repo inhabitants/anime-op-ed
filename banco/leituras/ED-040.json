@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "slice-of-life",
+    "tecnica_base": "aquarela-nanquim",
+    "paleta_regra": "naturalista",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "rolagem-vertical",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento utiliza estéticas de livro ilustrado em aquarela para estabelecer um respiro calmo após a tensão do episódio. As vinhetas do cotidiano reforçam o senso de familiaridade e acolhimento através de panorâmicas lentas e paleta naturalista.",
+  "regras": [
+    "Usar fundos pintados em aquarela com traço leve em nanquim para simular páginas de um diário ilustrado.",
+    "Manter a câmera estática ou em panorâmicas verticais/horizontais extremamente lentas para privilegiar o clima de calmaria.",
+    "Integrar os créditos de equipe diretamente sobre os quadros por meio de rolagem vertical fluida sem competir com a arte.",
+    "Garantir a transição suave entre diferentes pequenos recortes espaciais do mesmo cenário urbano.",
+    "Abster-se de cenas de ação grandiosa, focando exclusivamente na poética do espaço e na passagem sutil do tempo."
+  ]
+}

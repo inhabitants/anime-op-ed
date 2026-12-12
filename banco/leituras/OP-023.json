@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "estilizado-retro",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "silhueta-chapada",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem frenética e intercalada de cartões estilizados constrói um universo coral caótico, onde múltiplas narrativas criminosas se cruzam. O ritmo dinâmico e o uso de objetos em cena enfatizam a imprevisibilidade dos eventos e a conexão entre os personagens.",
+  "regras": [
+    "Iniciar a abertura com um objeto em movimento contínuo (como uma moeda ou carta) que transita entre as cenas.",
+    "Intercalar planos de apresentação de personagens com cartões tipográficos em alto contraste.",
+    "Utilizar transições rápidas de corte seco alinhadas aos tempos fortes da trilha sonora.",
+    "Alternar entre estética realista de cel-shading e vinhetas estilizadas em tons monocromáticos com tipografia marcante.",
+    "Culminar a sequência com o encadeamento de múltiplos personagens culminando em um clímax visual unificado."
+  ]
+}

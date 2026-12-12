@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "pop-comedia",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "naturalista",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "rotoscopia-danca",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento estabelece uma atmosfera leve e coreografada que contrasta com a tensão estratégica do episódio. Funciona como um número solo focado na expressividade e no carisma cômico da personagem principal.",
+  "regras": [
+    "Manter o fundo estático ou com loops curtos para destacar o movimento central do personagem",
+    "Utilizar paleta de cores consistente e alinhada à identidade visual da obra",
+    "Posicionar os créditos de forma fixa nas laterais para não interferir na animação principal",
+    "Sincronizar perfeitamente o ritmo dos cortes e passos com o andamento da música",
+    "Garantir iluminação plana sem sombreamentos complexos para facilitar a leitura visual rápida"
+  ]
+}

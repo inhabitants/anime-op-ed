@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "inversao-fundo",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "comodo-contra-mundo",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "abertura-seca",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem caótica mistura live-action monocromático e recortes vetorizados para retratar uma mente obsessiva aprisionada em repetições espaciais infinitas. O dinamismo visual explora o sufocamento urbano e a multiplicidade de personas do protagonista em corredores claustrofóbicos.",
+  "regras": [
+    "Sobrepor recortes de personagens vetoriais planos sobre fundos de corredores reais filmados em preto e branco.",
+    "Acelerar o ritmo de corte em montagem rápida sincronizada com a percussão antes da entrada do refrão.",
+    "Alterar bruscamente a paleta de cores monocromática para inversões neon de fundo a cada mudança de compasso.",
+    "Compor desfiles corais de personagens em planos estáticos repetidos que ganham variações de cor e posição.",
+    "Inserir tipografia estilizada com falhas e texturas rasgadas logo nos segundos iniciais sobre fundo preto."
+  ]
+}

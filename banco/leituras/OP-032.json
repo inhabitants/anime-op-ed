@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "parada-musical",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A abertura transmite uma atmosfera de conflito místico iminente através de contrastes marcantes entre entidades colossais e jovens combatentes. A montagem rítmica acelera progressivamente para destacar a urgência das batalhas sobrenaturais.",
+  "regras": [
+    "Usar silhuetas gigantescas contra fundos dinâmicos para estabelecer escala épica na introdução.",
+    "Alternar planos médios estáticos de personagens com cenas de ação acelerada nos momentos de pico musical.",
+    "Aplicar paletas de cores distintas e complementares para diferenciar facções ou personagens rivais.",
+    "Coordenar cortes rápidos e flashes de luz branca exatamente nas viradas de compasso instrumental.",
+    "Inserir créditos tipográficos translúcidos sobre cenários panorâmicos ou céus noturnos."
+  ]
+}

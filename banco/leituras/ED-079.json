@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "pop-comedia",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói um alívio cômico e caótico após o episódio, usando quadros dinâmicos que celebram a personalidade excêntrica da protagonista. A sucessão rápida de vinhetas coloridas reforça o ritmo frenético e descontraído característico da obra.",
+  "regras": [
+    "Utilizar paleta de fundo chapada em vermelho vivo com hachuras estilo mangá para isolar personagens em primeiro plano",
+    "Empregar vinhetas em miniatura com molduras amarelas no canto da tela para alternar gags visuais rápidas",
+    "Sincronizar a animação de dança de corpo inteiro com cortes secos a cada compasso da música",
+    "Integrar os créditos de texto na vertical lateral dentro de caixas delimitadas para manter o aspecto de página de quadrinho",
+    "Inserir transições com rasgos de papel ou quebras de tela para simular a estética de mídia impressa animada"
+  ]
+}

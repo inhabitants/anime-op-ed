@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "xerox-hachura",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "final",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem urbana veloz estabelece um ecossistema caótico e interconectado de personagens excêntricos. A transição constante de perspectivas fragmentadas constrói um retrato dinâmico da metrópole moderna.",
+  "regras": [
+    "Usar um objeto em cena (como uma lata arremessada) como transição de corte sequencial entre personagens distintos.",
+    "Apresentar cards de introdução de personagens com tipografia gestual pincelada sobre fundo monocromático plano.",
+    "Alternar planos urbanos panorâmicos em horário de crepúsculo com ações coreografadas de grande impacto físico.",
+    "Inserir quebras visuais em hachura de alto contraste para destacar momentos de transição de estrofe.",
+    "Manter o elenco coral reunido em cenários estáticos nos blocos finais para ancorar a sensação de comunidade."
+  ]
+}

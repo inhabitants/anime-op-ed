@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "silhueta-grafica",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "abstrato-simbolico",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento constrói uma atmosfera melancólica e introspectiva ao isolar a silhueta central em um cenário urbano minimalista e estático. A transição para linhas rústicas e texturas de esboço pontua momentos de ruptura emocional.",
+  "regras": [
+    "Manter o personagem central fixo em silhueta ou traço chapado no eixo da composição",
+    "Utilizar paleta monocromática com inserções pontuais de cor primária como acento dramático",
+    "Empregar fundos urbanos simplificados em vetor de alto contraste que mudam de tom por seção",
+    "Inserir inserções breves de traço de rascunho cru e feições expressivas rápidas para quebrar o ritmo",
+    "Integrar a tipografia dos créditos diretamente no cenário gráfico, imitando anotações manuais"
+  ]
+}

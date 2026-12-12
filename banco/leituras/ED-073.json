@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "abstrato-simbolico",
+    "integracao_creditos": "rolagem-vertical",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento estabelece um respiro melancólico e contemplativo após a tensão do episódio, mantendo a protagonista estática em um ambiente subaquático abstrato. A atmosfera introspectiva é sustentada por mudanças sutis de coloração na água e por uma cadência extremamente lenta de animação.",
+  "regras": [
+    "Manter o personagem principal isolado em um plano estático ou com micro-movimentos repetitivos ao longo de todo o encerramento",
+    "Utilizar uma paleta de cores monocromática na água com transições tonais lentas por seção musical",
+    "Aplicar rolagem vertical contínua de créditos tipográficos brancos diretamente sobre o cenário subaquático",
+    "Suprimir qualquer corte de ação complexo, focando exclusivamente na flutuação sutil e variação de luz de fundo",
+    "Inserir apenas um plano de close-facial isolado próximo ao final para quebra de ritmo antes do fade out"
+  ]
+}

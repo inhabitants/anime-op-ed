@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "still-em-2s",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento estabelece um clima de reflexão introspectiva e nostálgica, servindo como uma pausa suave após a tensão do episódio. A atmosfera noturna e contemplativa conduz o espectador a um estado de calmaria emocional.",
+  "regras": [
+    "Manter o plano de fundo estático com variações sutis de ondulação ou iluminação em camadas sobrepostas.",
+    "Utilizar paleta monocromática com predominância de tons noturnos azulados e foco em um único elemento luminoso central.",
+    "Movimentação interna extremamente contida da silhueta ou personagem, simulando flutuação ou silêncio em loop lento.",
+    "Ausência de cortes rápidos, privilegiando a duração prolongada de cada quadro fixo em dois terços ou mais.",
+    "Tipografia de créditos fundida diretamente ao cenário aquático ou noturno com transparências suaves e sem sobreposição agressiva."
+  ]
+}

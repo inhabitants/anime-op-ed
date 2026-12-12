@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "aquarela-nanquim",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento estabelece um respiro melancólico e contemplativo após o episódio, isolando retratos estáticos e texturas sombrias para desacelerar o ritmo emocional.",
+  "regras": [
+    "Usar paleta restrita com acento de cor única por quadro",
+    "Priorizar takes estáticos com animação sutil de camadas",
+    "Manter a câmera travada em enquadramentos centrados",
+    "Aplicar texturas orgânicas de nanquim e aquarela no fundo",
+    "Posicionar tipografia de créditos em faixa inferior discreta"
+  ]
+}

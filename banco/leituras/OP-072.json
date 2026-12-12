@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "aquarela-nanquim",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "comodo-contra-mundo",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "final",
+    "papel_elenco": "dupla"
+  },
+  "tese": "A abertura transmite uma atmosfera contemplativa e tensa através de texturas manuais sobre cenários estáticos. A paleta quente de entardecer contrasta com a rigidez dos traços dos personagens isolados.",
+  "regras": [
+    "Manter o fundo com pintura estática em aquarela texturizada enquanto sutis variações de luz pontuam a cena.",
+    "Utilizar contornos em nanquim marcados com hachuras visíveis para reforçar o tom rústico e artesanal.",
+    "Conectar estáticas lentas com panorâmicas curtas em ciclos de fade suave para manter o ritmo melancólico.",
+    "Empregar transições cromáticas por seções para marcar a progressão emocional sem cortes bruscos na ação.",
+    "Omitir elementos gráficos de texto durante as sequências centrais, reservando qualquer tipografia para o encerramento da música."
+  ]
+}

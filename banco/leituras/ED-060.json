@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói um respiro visual leve e coreografado que contrasta com a tensão psicológica do episódio. A paleta suave e os movimentos circulares desaceleram o ritmo emocional antes da tela preta final.",
+  "regras": [
+    "Manter paleta de tons pastéis contínuos sem variações dramáticas de iluminação por cena.",
+    "Utilizar enquadramentos estáticos em 2s com foco em posturas corporais isoladas e simétricas.",
+    "Posicionar os créditos tipográficos de forma fixa na faixa inferior do quadro, sem sobreposição direta aos rostos.",
+    "Empregar transições limpas com cortes secos ou fades curtos entre as vinhetas estéticas dos personagens.",
+    "Evitar cenas de ação complexas, priorizando o balanço e rotação suave dos elementos em primeiro plano."
+  ]
+}

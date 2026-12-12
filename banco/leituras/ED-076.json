@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "colagem-grafica",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento constrói uma atmosfera lúdica e tradicional japonesa utilizando recortes de papel texturizados emoldurados por padrões ornamentais. A sucessão de vinhetas emolduradas com personagens em silhueta e aquarela oferece um respiro estilizado após a tensão narrativa.",
+  "regras": [
+    "Utilizar texturas de papel japonês dourado e padrões florais ornamentais como fundo fixo para todas as composições.",
+    "Compor a base da cena com silhuetas pretas de folhagens e objetos estáticos sobrepostos por elementos coloridos recortados.",
+    "Inserir os créditos textuais tipográficos em colunas verticais laterais com alinhamento fixo e fontes serifadas tradicionais.",
+    "Aplicar vinhetas em formato de moldura de painel para exibir recortes estáticos ou animações limitadas de personagens secundários.",
+    "Concluir a sequência com a transformação gráfica de um elemento central em vetor luminoso sobre fundo neutro antes do fade final."
+  ]
+}

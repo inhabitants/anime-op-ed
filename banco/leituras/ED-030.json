@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "pop-comedia",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "colagem-grafica",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói um respiro leve e lúdico após a tensão do episódio, usando estética de recorte de papel e texturas artesanais. A paleta varia por seções enquanto personagens chibi minimalistas interagem com objetos cotidianos e cenários estáticos.",
+  "regras": [
+    "Usar recortes de papel e texturas pontilhadas (halftone) como base visual de fundo e personagens",
+    "Mudar a paleta de cores monocromáticas por seções sincronizadas com a batida da música",
+    "Fixar créditos tipográficos em colunas laterais estáticas sem interferir no centro da cena",
+    "Empregar animação contida baseada em loops curtos e recortes bidimensionais articulados",
+    "Inserir elementos gráficos analógicos como vinis, polaroids e fitas adesivas simulando scrapbook"
+  ]
+}

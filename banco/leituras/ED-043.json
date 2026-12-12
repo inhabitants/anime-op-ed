@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "slice-of-life",
+    "tecnica_base": "rotoscopia",
+    "paleta_regra": "naturalista",
+    "quebra_tecnica": "live-action",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento utiliza gravações em vídeo real de uma scooter em movimento pelas ruas para criar uma atmosfera nostálgica de trânsito cotidiano. A alternância entre live-action e traço tradicional estabelece um contraste marcante entre o mundo real e a animação do episódio.",
+  "regras": [
+    "Usar imagens de referência em vídeo real gravadas da perspectiva do guidão de um veículo como base para a montagem de fundo",
+    "Manter a paleta de cores naturalista e urbana para contrapor com a estilização animada dos personagens principais",
+    "Inserir inserções fotográficas estáticas em molduras geométricas flutuantes de forma rítmica com a percussão da trilha",
+    "Aplicar silhuetas animadas sobrepostas a céus com gradientes dramáticos e iluminação estelar fixa",
+    "Posicionar os letreiros de crédito alinhados na margem inferior do quadro sobre fundos limpos e sem poluição visual"
+  ]
+}

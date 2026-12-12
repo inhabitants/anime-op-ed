@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "still-animado",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "still-e-pan",
+    "custo_producao_ia": "so-still",
+    "curva_pre_refrao": "linear",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "solo"
+  },
+  "tese": "A abertura transmite uma atmosfera sacra e dolorosa por meio de estáticas inspiradas em pinturas renascentistas e texturas orgânicas. O isolamento do personagem contra um fundo celestial e decaído enfatiza a carga dramática de sua existência.",
+  "regras": [
+    "Utilizar obras de arte clássicas ou texturas orgânicas texturizadas como fundo contínuo de cenas paradas",
+    "Aplicar sobreposições tipográficas douradas com efeito de brilho suave diretamente sobre os quadros",
+    "Manter o motor de movimento estrito a pan e zoom lento (ken burns) sobre ilustrações detalhadas",
+    "Empregar paletas monocromáticas com predominância de tons terrosos, laranjas e dourados",
+    "Inserir silhuetas semitransparentes com contornos luminosos para destacar a figura central"
+  ]
+}

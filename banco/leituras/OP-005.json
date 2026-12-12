@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-10",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "corte-seco",
+    "entrada_titulo": "parada-musical",
+    "papel_elenco": "solo"
+  },
+  "tese": "A perda da inocência aparece como fratura de identidade em superfícies espelhadas e viradas cromáticas, até o protagonista aceitar a própria monstruosidade como única estabilidade possível.",
+  "regras": [
+    "Segurar planos estáticos ou aproximação milimétrica na intro vocal e cortar exatamente quando a respiração cessa e a bateria entra.",
+    "Usar virada instantânea de monocromia pra saturação total sem corte físico como revelação psicológica.",
+    "Em tracking lateral diante de vitrines/espelhos, fazer o reflexo mostrar postura ou olhar divergente do corpo real.",
+    "Fragmentar o quadro em estilhaços poligonais na ponte acelerada, preenchendo cada faceta com velocidades diferentes.",
+    "Retornar no fim ao mesmo lugar e postura do começo, mas transformados (curvado na cadeira -> de pé no mesmo espaço)."
+  ]
+}

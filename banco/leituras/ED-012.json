@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "caminhada-loop",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "caminhada-loop",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento constrói uma atmosfera densa e introspectiva através de silhuetas em progressão monocromática com lampejos de luz focalizada. A dissolução final do cenário em interferências visuais reforça o estado mental de isolamento.",
+  "regras": [
+    "Manter o fundo em tons escuros e chapados enquanto apenas o personagem em primeiro plano recebe iluminação em tom saturado",
+    "Utilizar loops de caminhada lateral com variações mínimas de opacidade para simular deslocamento sem sair do eixo",
+    "Inserir falhas eletrônicas e linhas de varredura do tipo scanline de forma pontual para corromper a transição entre seções",
+    "Integrar todos os créditos tipográficos em faixa inferior discreta com opacidade reduzida",
+    "Encerrar a sequência com um elemento visual de olhar ou olho estilizado que focaliza a silhueta em queda"
+  ]
+}

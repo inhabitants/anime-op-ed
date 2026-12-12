@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "comodo-contra-mundo",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "so-still",
+    "dispositivo_ed": "still-em-2s",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento utiliza um enquadramento fixo e claustrofóbico que intensifica a sensação de vigilância e opressão psicológica sobre o espectador. A paleta monocromática escura sela o tom melancólico e misterioso do universo da série.",
+  "regras": [
+    "Manter o plano totalmente estático em 2s ou still durante todo o segmento sem cortes",
+    "Utilizar paleta de cores extremamente reduzida com predominância de sombras profundas",
+    "Posicionar os créditos tipográficos unicamente na faixa inferior da composição",
+    "Eliminar qualquer elemento dinâmico de fundo para focar na micro-expressão do personagem central",
+    "Construir o ritmo visual estritamente casado com as notas graves da trilha sonora"
+  ]
+}

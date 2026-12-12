@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "abstrato-simbolico",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento constrói uma atmosfera de melancolia fria e despersonalização através de manequins e fragmentos quebrados. A paleta monocromica com acentos vermelhos e verdes intensifica a sensação de tragédia contida.",
+  "regras": [
+    "Manter fundo predominantemente monocromico com um único elemento de cor hiper-saturada como ponto focal principal",
+    "Utilizar closes estáticos em texturas de porcelana, vidro quebrado ou superfícies cerâmicas com sutil variação de luz",
+    "Posicionar os créditos tipográficos em blocos estáticos nas margens laterais com alinhamento vertical rígido",
+    "Aplicar sobreposições de camadas translúcidas simulando reflexos em superfícies foscas ou água",
+    "Ceder o centro da composição a formas geométricas fragmentadas ou manequins em desconstrução gradual"
+  ]
+}

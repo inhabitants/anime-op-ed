@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "pop-comedia",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "parada-musical",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A abertura utiliza cortes frenéticos entre gags visuais e cenas cotidianas para expor a imprevisibilidade cômica e o tom absurdo do mundo. A montagem dinâmica e colorida reflete o ritmo acelerado e o caos bem-humorado da rotina escolar.",
+  "regras": [
+    "Usar fundos brancos ou pastéis limpos com tipografia colorida estática em destaque tipográfico.",
+    "Intercalar gags visuais de ação rápida em looping com momentos de calmaria cômica.",
+    "Acelerar o ritmo de corte progressivamente em direção ao pré-refrão utilizando transições rítmicas.",
+    "Apresentar cada personagem com um objeto ou gag distintiva logo no início da introdução.",
+    "Finalizar a sequência musical com um corte seco para o logotipo centralizado sobre fundo neutro."
+  ]
+}

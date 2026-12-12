@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "still-em-2s",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "A animação sustenta uma tensão psicológica constante através do confinamento visual de um único plano detalhe. A paleta restrita pontua a urgência emocional e o isolamento da personagem central.",
+  "regras": [
+    "Manter o plano fechado em um único elemento visual durante todo o encerramento.",
+    "Utilizar paleta de cor monocromática com um tom saturado de destaque para focar a atenção.",
+    "Aplicar legendas e créditos diretamente sobre a camada de arte com tipografia simples.",
+    "Controlar o ritmo de animação em intervalos longos para simular estase visual.",
+    "Evitar transições complexas de câmera, priorizando variações sutis de opacidade ou escala."
+  ]
+}

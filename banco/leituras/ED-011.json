@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "pop-comedia",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "still-e-pan",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "caminhada-loop",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento utiliza um único plano aéreo zenital estático sobre um táxi em loop para proporcionar um respiro cômico e minimalista após a tensão do episódio. A paleta monocromática de fundo varia por seções enquanto os créditos tipográficos dividem rigidamente o espaço com o veículo em movimento constante.",
+  "regras": [
+    "Manter o eixo da câmera estático em tomada zenital (top-down) durante todo o encerramento",
+    "Alterar a cor de fundo chapado (fundo monocromático) em cortes secos conforme as estrofes musicais",
+    "Posicionar os créditos tipográficos em blocos fixos nas laterais do quadro sem sobrepor o elemento central em movimento",
+    "Utilizar animação em loop para o veículo principal dando a ilusão de deslocamento contínuo em espaço vetorial",
+    "Inserir elementos gráficos secundários minimalistas (como animais ou silhuetas) cruzando o fundo em direções ortogonais"
+  ]
+}

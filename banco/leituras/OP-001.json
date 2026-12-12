@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-10",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "xerox-hachura",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "parada-musical",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "Os protagonistas começam confinados sob a sombra de um inimigo incompreensível e convertem desespero em fúria cinética coletiva, transformando o próprio corpo em arma.",
+  "regras": [
+    "Estruturar em três marchas de cortes: verso contemplativo (>3s), micro-cortes no pré-refrão e planos contínuos de 1 a 1,5s no refrão.",
+    "Usar match cut cinético mantendo direção, ângulo e velocidade do vetor de movimento entre planos distintos.",
+    "Travar o ponto focal no centro do quadro enquanto o cenário desliza com forte motion blur em perseguições.",
+    "Inserir rajada gráfica de 6 a 12 quadros em xilogravura/hachura de duas cores e tipografia massiva na crise pré-refrão.",
+    "Fechar a peça num tableau estático coletivo em contraluz pra dar alívio visual depois da ação contínua."
+  ]
+}

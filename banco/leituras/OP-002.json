@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-10",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "xerox-hachura",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "parada-musical",
+    "papel_elenco": "dupla"
+  },
+  "tese": "O protagonista reencena mitos de criação e divindade num mundo moderno desumanizado, mas a estética contrapõe sua pose messiânica a monstros e sombra, expondo corrupção moral e megalomania.",
+  "regras": [
+    "Acelerar o pré-refrão reduzindo progressivamente a escala do plano (médio, close, macro) a cada dois tempos sem depender de ação física complexa.",
+    "Conectar personagens em contextos opostos por match cut de gesto na mesma área do quadro.",
+    "Inserir 1 a 2 planos em negativo de alto contraste ou xerox P&B exatamente antes do refrão.",
+    "Segurar a cartela do título numa parada limpa da música por 6 a 8 segundos sem cortes ao redor.",
+    "Fechar o clímax num travelling reverso longo que revela um fundo monumental atrás do personagem centralizado."
+  ]
+}

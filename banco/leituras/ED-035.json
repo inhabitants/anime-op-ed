@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "panoramica-continua",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento estabelece um respiro contemplativo e solitário, utilizando uma panorâmica horizontal contínua de vegetação que cresce para modular o ritmo emocional. A ausência de cortes abruptos prolonga a imersão na calmaria melancólica.",
+  "regras": [
+    "Manter o plano horizontal contínuo com deslocamento lento e constante para frente sem cortes de ângulo.",
+    "Evoluir a paleta de cores e adorno de flora em camadas progressivas ao longo do mesmo eixo de movimento.",
+    "Movimentar o corpo central flutuando em trajetória sutil e contida, sem oscilações bruscas de velocidade.",
+    "Aplicar partículas luminosas de fundo em looping estável para gerar profundidade espacial sem desfoque complexo.",
+    "Integrar os créditos de texto de forma minimalista diretamente sobre o traçado ambiental sem interferir na leitura."
+  ]
+}

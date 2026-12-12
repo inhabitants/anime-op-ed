@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "estilizado-retro",
+    "tecnica_base": "lapis-giz",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "livro-ilustrado",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento utiliza um estilo visual artesanal simulando giz e aquarela sobre papel para criar um respiro nostálgico e melancólico. As vinhetas soltas em formato de quadrinhos e páginas de álbum remetem à intimidade e à memória após a tensão do episódio.",
+  "regras": [
+    "Manter textura de papel ou fundo rústico constante em todas as transições",
+    "Usar traço de contorno imperfeito e hachuras finas para simular desenho a mão",
+    "Dividir a tela em painéis ou molduras estilo storyboard para organizar créditos",
+    "Alternar paletas de cores chapadas por seções para marcar passagens de tempo ou local",
+    "Integrar tipografia de créditos diretamente na cena como elementos gráficos dentro de quadros de papel"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "naturalista",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "still-camada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem alterna retratos estáticos de personagens sorridentes sobre fundos urbanos em desfoque frenético, transmitindo um contraste desconcertante entre alienação cotidiana e colapso iminente. O uso de sobreposições em loop e escala distorcida cria uma atmosfera onírica e opressiva própria de thrillers psicológicos.",
+  "regras": [
+    "Sobrepor personagens sorridentes imóveis sobre travellings urbanos acelerados com desfoque de movimento horizontal",
+    "Inserir breves vinhetas de colagem texturizada ou imagens fotográficas reais para quebrar o fluxo da animação tradicional",
+    "Utilizar planos médios centralizados com o elenco posicionado estaticamente em cenários caóticos ou desolados",
+    "Acelerar o ritmo de corte dos planos estáticos de personagens conforme o arranjo musical atinge o pré-refrão",
+    "Posicionar o logotipo do título de forma tipográfica industrial sobreposta ao movimento de câmera central"
+  ]
+}

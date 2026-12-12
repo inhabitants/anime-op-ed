@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "caminhada-loop",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "caminhada-loop",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento constrói uma atmosfera de introspecção melancólica e solidão poética através de uma paleta suave e movimentos contidos. A estética delicada desacelera o ritmo após a tensão do episódio, focando na intimidade e na memória.",
+  "regras": [
+    "Manter o personagem principal isolado em um plano central estático ou de caminhada em loop contínuo",
+    "Utilizar paleta monocromática ou pastel suave com transições fluidas de fundo sem cortes bruscos",
+    "Aplicar texturas leves de aquarela ou ruído sutil sobre os quadros para reforçar a sensação de memória",
+    "Posicionar os créditos de forma discreta na faixa inferior com opacidade reduzida e tipografia fina",
+    "Evitar animações de ação complexas, priorizando respiração, cabelo ao vento e pequenas variações de luz"
+  ]
+}

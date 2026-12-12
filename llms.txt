@@ -1,0 +1,21 @@
+# Anime OP/ED Bank
+
+> 158 anime openings and endings measured frame by frame (shot count, shot length, camera vs subject optical flow, dark frame share, audio beat) and read as grammar (one-sentence thesis, five directing rules, labels from a closed taxonomy). A reference library for directing music videos and for briefing and evaluating video and music LoRAs. No footage is stored: only links to official uploads, measurements and original commentary. Code MIT, data CC BY 4.0. Code and labels are in Portuguese.
+
+## How an agent should use this repo
+
+- To answer "what does a melancholic ending look like" or "how fast does a shonen opening cut": run `node banco/anime.mjs busca --escola <escola> --tipo <op|ed>` and `node banco/anime.mjs ficha <ID>`, or read `banco/pecas.jsonl` (one JSON per line).
+- The taxonomy (every allowed label and what it means) is in `banco/nucleo.mjs` (`EIXOS_COMUNS`, `EIXOS_OP`, `EIXOS_ED`). Print it with `node banco/anime.mjs eixos`. Never invent a label outside it.
+- To compare a user's own edit with the bank: `python decupagem/decupa.py <file-or-youtube-link> --json` returns the same measurements (`planos`, `plano_mediana_s`, camera and subject motion in % of frame per second, `escuro`), then compare with `node banco/anime.mjs compara`.
+- To add a piece: `node banco/anime.mjs adiciona --tipo op --obra "..." --url ...`, then `node banco/ingere.mjs --id <ID>` (needs ffmpeg, yt-dlp, the Python deps in requirements.txt, and GEMINI_API_KEY for the reading), then `node banco/publica.mjs`.
+- Use the bank as a brief and as an evaluation ruler. Do not use frames of these anime as training data: the rules and numbers transfer to original characters; the drawings belong to the studios.
+
+## Files
+
+- [README.md](README.md): overview, results, how to run.
+- [banco/nucleo.mjs](banco/nucleo.mjs): taxonomy and validation.
+- [banco/pecas.jsonl](banco/pecas.jsonl): the compiled bank.
+- [banco/CATALOGO.md](banco/CATALOGO.md): human-readable catalog.
+- [banco/prompts/op.txt](banco/prompts/op.txt), [banco/prompts/ed.txt](banco/prompts/ed.txt): the reading prompts.
+- [decupagem/decupa.py](decupagem/decupa.py): the measurement engine CLI.
+- [site/](site/): the static page and its data.json.

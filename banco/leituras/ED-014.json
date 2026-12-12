@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "caminhada-loop",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento constrói uma atmosfera analítica e fria, contrapondo a tensão do episódio com uma catalogação metódica dos personagens. A direção foca em retratos estáticos e interfaces digitais que transmitem vigilância fria.",
+  "regras": [
+    "Usar paleta monocromática com acentos de ciano e vermelho para manter identidade visual restrita",
+    "Inserir glitch e scanlines digitais sobre os quadros para reforçar a estética cibernética",
+    "Apresentar os personagens em planos de perfil com marcações de escala como fichas criminais",
+    "Manter a câmera contida com movimentos lentos e transições baseadas em barras de carregamento",
+    "Integrar os créditos diretamente na cena como metadados textuais sobre os personagens"
+  ]
+}

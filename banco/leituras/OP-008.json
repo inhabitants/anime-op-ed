@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-10",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "3d-hibrido",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "3d",
+    "fio_condutor": "comodo-contra-mundo",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "corte-seco",
+    "entrada_titulo": "abertura-seca",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "O contraste entre um apartamento bege comum e missões noturnas saturadas revela a morte transformada em arena clandestina sem heroísmo, guiada só pelo pavor mecânico da sobrevivência.",
+  "regras": [
+    "Usar um objeto circular da narrativa (a esfera) como máscara/lente vinhetada pra exibir fragmentos rápidos do que vem.",
+    "Alternar um cômodo cotidiano lavado com a noite saturada da missão, abrindo e fechando no mesmo cômodo.",
+    "Sobrepor uma camada monocromática/esboço estática a 50% de transparência sobre o 2D pra criar tensão sem animar mais.",
+    "Fazer mergulho satelital acelerado cortando seco pra interior hermético e claustrofóbico.",
+    "Desacelerar bruscamente no pós-refrão pra planos estáticos de sala vazia e detalhes preparando a pose final."
+  ]
+}

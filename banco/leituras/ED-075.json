@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "naturalista",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "rolagem-vertical",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento constrói um clima de isolamento urbano e estagnação melancólica após o episódio. A atmosfera traduz o peso psicológico da vulnerabilidade do protagonista perante o sistema.",
+  "regras": [
+    "Usar câmera estática ou com pan lentos em cenários urbanos desolados para fixar o desamparo",
+    "Manter o personagem em posturas retraídas e estáticas (agachado, sentado em trens) para contrapor o fluxo dinâmico da multidão",
+    "Empregar paleta fria e realista com contrastes marcantes para isolar o protagonista do ambiente",
+    "Integrar os créditos via rolagem vertical contínua diretamente sobre os quadros de fundo",
+    "Preservar ritmo calmo sem cortes abruptos de ação para dar tempo de respiro emocional ao espectador"
+  ]
+}

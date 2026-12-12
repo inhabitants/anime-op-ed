@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "aquarela-nanquim",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "xerox-hachura",
+    "fio_condutor": "caminhada-loop",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "rolagem-vertical",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói uma atmosfera melancólica e introspectiva ao retratar a rotina minimalista do protagonista. A linguagem visual minimalista funciona como um respiro emocional direto após o clímax do episódio.",
+  "regras": [
+    "Manter a paleta de cores restrita a tons terrosos, preto e branco para gerar sobriedade",
+    "Aplicar traços em estilo nanquim e aquarela simulando papel artesanal envelhecido",
+    "Utilizar animação contida em tempos lentos com foco em pequenos gestos cotidianos",
+    "Integrar os créditos de equipe diretamente sobre os quadros com tipografia discreta",
+    "Preservar a câmera estática ou com movimentos pan mínimos para enfatizar o isolamento"
+  ]
+}

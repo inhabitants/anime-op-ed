@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "abertura-seca",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem frenética e a paleta saturada com contrastes de luz transmitem a progressão de um mundo opressor para a superação explosiva pelo esforço humano. A câmera dinâmica e a quebra de ritmo visualizam a escalada de poder e a união do grupo rumo ao combate.",
+  "regras": [
+    "Iniciar com um close macro de um objeto emblemático iluminado por contraste antes de introduzir o elenco.",
+    "Alternar planos estáticos de apresentação de personagens com rajadas rápidas de sakuga em widescreen vertical.",
+    "Acelerar o corte e a frequência de flashs de luz na transição para o pré-refrão, simulando aumento de energia.",
+    "Inserir o título da obra com tipografia pincelada e explosão de partículas em fundo monocromático.",
+    "Encerrar com uma foto de grupo estática em plano aberto sobre fundo cósmico ou paisagem vasta."
+  ]
+}

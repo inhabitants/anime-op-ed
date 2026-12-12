@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "colagem-grafica",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento constrói uma atmosfera de melancolia urbana através de texturas analógicas e intervenções artísticas sobre fotografias reais. A fusão entre traço gráfico estilizado e cenários fotográficos reais gera um tom contemplativo e melancólico.",
+  "regras": [
+    "Utilizar fotografias reais em preto e baixo contraste como fundo fixo para animação 2D recortada",
+    "Mudar a paleta monocromática de fundo por seções temporais da música",
+    "Aplicar texturas de serigrafia e retículas sobre os personagens para unificar o desenho ao fundo fotográfico",
+    "Manter a câmera estática ou com mínimos movimentos de panorâmica lenta para valorizar a colagem",
+    "Integrar a tipografia dos créditos diretamente sobre os elementos gráficos das paredes e texturas do cenário"
+  ]
+}

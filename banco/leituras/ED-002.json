@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "pop-comedia",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "rotoscopia-danca",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói uma atmosfera leve e descontraída após a tensão do episódio, usando coreografias cotidianas para humanizar o elenco. A paleta vibrante e a rotação de cenários por personagem reforçam o ritmo dinâmico e festivo da sequência.",
+  "regras": [
+    "Usar paletas de fundo chapadas com transições de cor baseadas em cortes secos por personagem",
+    "Manter o motor de movimento focado em danças cíclicas e gestos corporais repetitivos",
+    "Aplicar contornos de traço estilo esboço cru com leve interferência de hachuras",
+    "Fazer a entrada dos créditos integrar-se de forma fluida ao fundo colorido de cada cena",
+    "Alternar vinhetas de curta duração com transições rápidas em loop sem perder a unidade visual"
+  ]
+}

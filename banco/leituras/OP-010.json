@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "alto-contraste-neon",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "final",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem fragmentada e caótica de recortes, texturas mistas e cores vibrantes expõe a instabilidade psicológica de um protagonista comum inserido em um universo bizarro de forças paranormais. O ritmo frenético de cortes reflete o constante estado de pressão interna entre a mediocridade cotidiana e o poder avassalador reprimido.",
+  "regras": [
+    "Usar colagem mista com fotografias reais, texturas de papel rasgado e animação tradicional plana para contrapor o cotidiano ao fantástico",
+    "Aplicar paleta de alto contraste neon sobre fundos pretos ou saturados para criar impacto visual imediato",
+    "Construir transições rítmicas aceleradas baseadas em contadores numéricos e marcações de tempo na tela",
+    "Distribuir vinhetas soltas de personagens em quadros múltiplos e geométricos que se reorganizam constantemente",
+    "Inserir tipografia estilizada em blocos pesados interconectados com texturas de meio-tom e ruído gráfico"
+  ]
+}

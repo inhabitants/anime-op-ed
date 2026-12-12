@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "alto-contraste-neon",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "solo"
+  },
+  "tese": "A montagem intensa com cortes rápidos e o forte contraste de cores transmitem uma jornada de superação e combate impetuoso. O dinamismo visual do tecido vermelho contra fundos minimalistas reforça o conflito interno e externo da personagem.",
+  "regras": [
+    "Utilizar fundos limpos em alto contraste para destacar a silhueta em movimento contra o cenário minimalista",
+    "Sincronizar cortes rápidos de câmera exatamente com as batidas fortes da percussão",
+    "Inserir elementos coreográficos com tecidos longos fluindo para guiar a direção do olhar do espectador",
+    "Alternar entre planos fechados de expressão intensa e planos abertos de coreografia corporal completa",
+    "Acelerar a frequência de frames e transições de cena imediatamente antes do início do refrão"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "comodo-contra-mundo",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "dupla"
+  },
+  "tese": "A montagem fragmentada com sobreposições e texturas urbanas transmite a urgência psicológica e o isolamento de personagens marginalizados pelo sistema. O contraste entre cenas estáticas e explosões visuais reflete a tensão constante entre apatia e revolta.",
+  "regras": [
+    "Sobrepor texturas de ruído digital, scanlines e elementos gráficos tipográficos sobre imagens de fundo urbana dessaturadas",
+    "Utilizar transições de flash de luz estroboscópica em cortes secos rápidos para marcar mudanças rítmicas",
+    "Alternar silhuetas de personagens em contre-jour com closes fotográficos de forte contraste e granulação",
+    "Empregar paleta de cores restrita com forte predominância de azul ciano, branco estourado e detalhes pontuais em vermelho",
+    "Conectar cortes de cena através de movimentos circulares de câmera e rotação de elementos geométricos"
+  ]
+}

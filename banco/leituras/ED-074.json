@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "pop-comedia",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "caminhada-loop",
+    "integracao_creditos": "rolagem-vertical",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento utiliza um tom irreverente e pastelão em contraste com o drama denso do episódio. A animação em loop com figuras estilizadas funciona como uma válvula de escape cômica.",
+  "regras": [
+    "Manter fundo abstrato em loop com padrões geométricos ou texturas simples",
+    "Usar personagens chibi ou simplificados em repetição ritmada",
+    "Aplicar rolagem vertical rápida de créditos sobre área de cor chapada",
+    "Inserir transições com vinhetas gráficas e objetos cotidianos animados",
+    "Garantir paleta vibrante em blocos contrastantes para aliviar a tensão do episódio"
+  ]
+}

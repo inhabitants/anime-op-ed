@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "panoramica-continua",
+    "integracao_creditos": "rolagem-vertical",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "Este encerramento constrói uma atmosfera solene e opressiva, utilizando paisagens abstratas em tons terrosos escuros que estendem o peso dramático do episódio. A câmera deslizante e minimalista reforça a sensação de isolamento e contemplação melancólica.",
+  "regras": [
+    "Utilizar panorâmicas contínuas e lentas sobre fundos abstratos ou texturizados para gerar imersão contemplativa",
+    "Manter paleta de cores restrita a tons monocromáticos escuros com acentos sutis de iluminação",
+    "Empregar rolagem vertical contínua de créditos tipográficos alinhados geometricamente em diagonal",
+    "Priorizar a imobilidade de elementos centrais, focando o movimento unicamente no deslocamento lento da câmera",
+    "Evitar cortes abruptos, mantendo transições longas e suaves entre as tomadas de paisagem"
+  ]
+}

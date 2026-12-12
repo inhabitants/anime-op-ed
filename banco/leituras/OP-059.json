@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem transita entre o cotidiano urbano dinâmico e confrontos violentos marcados por transições estroboscópicas. O uso de texturas de esboço cru contrasta com a limpeza do cel shading para revelar a tensão interna dos personagens.",
+  "regras": [
+    "Iniciar com panoramica de ambiente urbano em tons frios antes de introduzir o elenco em plano medio",
+    "Intercalar caminhadas lineares de perfil com takes estaticos de contemplacao em contraluz",
+    "Aplicar quebra visual com filtros de hachura e tons quentes (laranja/amarelo) nos momentos de flashback ou confronto",
+    "Sincronizar cortes de acao corporal acelerada com a batida do pre-refrao musical",
+    "Encerrar com composicao de silhueta ou recorte em espaco escuro com fonte de luz pontual"
+  ]
+}

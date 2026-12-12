@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "aquarela-nanquim",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "final",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A abertura estabelece um mundo de tons suaves e etéreos onde anjos caídos coexistem em uma atmosfera melancólica e introspectiva. A progressão visual transita de panorâmicas celestes para recortes cotidianos que revelam a rotina comunitária dos personagens.",
+  "regras": [
+    "Iniciar a sequência com um objeto brilhante em queda livre que corta o céu nublado até atingir o solo",
+    "Apresentar os personagens em vinhetas estáticas de cotidiano intercaladas com planos gerais da cidade circular",
+    "Utilizar transições suaves de fade e pan slow-motion para enfatizar a serenidade e o lirismo das cenas",
+    "Manter uma paleta de cores dessaturada e tons pastéis para reforçar a atmosfera melancólica e onírica",
+    "Exibir o título da obra apenas na reta final da introdução, centralizado sobre uma superfície rústica com quebra dramática"
+  ]
+}

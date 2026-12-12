@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "fantasia-epica",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "panoramica-continua",
+    "integracao_creditos": "rolagem-vertical",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento estabelece um respiro contemplativo e suave após a tensão do episódio. Através de panorâmicas contínuas e tons pastéis, o clima emocional transita para uma calmaria nostálgica.",
+  "regras": [
+    "Manter fundos pintados em tons pastéis contínuos para evocar serenidade narrativa.",
+    "Utilizar rolagem vertical lenta de créditos tipográficos em amarelo suave sobre cenários abertos.",
+    "Empregar movimentos de câmera panorâmicos e fluidos para acompanhar a progressão dos personagens.",
+    "Garantir que a animação dos personagens principais mantenha ciclos de caminhada ou pausas estáticas harmoniosas.",
+    "Evitar cortes secos excessivos, privilegiando transições suaves que preservem o tom meditativo."
+  ]
+}

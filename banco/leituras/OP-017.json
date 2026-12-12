@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "xerox-hachura",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "solo"
+  },
+  "tese": "A montagem constrói uma atmosfera opressiva por meio de planos rápidos de perseguição e silhuetas fragmentadas. O uso de texturas sanguinolentas sobre traços limpos evidencia uma investigação imersiva na culpa e na paranoia do protagonista.",
+  "regras": [
+    "Uso de paleta monocrômica com acentos em vermelho escuro para momentos de tensão psicológica",
+    "Alternância entre planos estáticos de caminhada e cortes rápidos de movimento de câmera em primeira pessoa",
+    "Inserção de texturas gráficas sobrepostas aos quadros para simbolizar trauma ou corrupção",
+    "Tipografia clássica com inserção progressiva de elementos visuais como espadas ou rachaduras",
+    "Uso de reflexos e espelhos para evidenciar fragmentação de identidade"
+  ]
+}

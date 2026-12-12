@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "dupla"
+  },
+  "tese": "A montagem hipercinética e o contraste cromático intenso comunicam um universo de conflito perpétuo e confronto direto de forças opostas. A rivalidade central e a energia inesgotável definem o tom agressivo e competitivo da narrativa.",
+  "regras": [
+    "Usar tipografia tipográfica gigante integrada ao fundo com linhas geométricas diagonais cortando o enquadramento",
+    "Apresentar a galeria de personagens em ritmo acelerado com pane-escala e o nome do personagem em caracteres massivos",
+    "Criar uma transição de transformação corporal através de múltiplas camadas de efeitos luminosos e flash estroboscópico",
+    "Alternar planos estáticos de pose de poder com sequências de ação em velocidade extrema",
+    "Utilizar simetria visual e espelhamento no clímax do refrão para confrontar os dois protagonistas"
+  ]
+}

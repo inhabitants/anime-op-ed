@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "fantasia-epica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "naturalista",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "panoramica-continua",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói uma atmosfera de melancolia serena e contemplação épica após a tensão do episódio. A narrativa visual acompanha a jornada de superação e a vastidão de paisagens nórdicas distantes.",
+  "regras": [
+    "Manter a paleta de cores restrita a tons frios de inverno com transições suaves para luz natural dourada",
+    "Utilizar panorâmicas lentas de paisagens naturais para ancorar o tom contemplativo",
+    "Empregar enquadramentos fixos em silhueta e personagem centralizado de costas",
+    "Integrar os créditos de forma sutil e espaçada nos quadros de transição",
+    "Alternar takes calmos de ambiente com curtos momentos de aceleração dramática"
+  ]
+}

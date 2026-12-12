@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "slice-of-life",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "naturalista",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "comodo-contra-mundo",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "final",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A abertura traduz o isolamento ansioso da protagonista através de espaços claustrofóbicos e transições caóticas, que gradualmente cedem a interações visuais coloridas com o grupo. O design visual contrasta momentos de paralisia social em tons frios com explosões de energia em paletas vibrantes e texturas mistas.",
+  "regras": [
+    "Usar fundos escuros monocromáticos com objetos flutuando ao redor de um personagem central imóvel para denotar isolamento.",
+    "Alternar planos fechados de instrumentos musicais com close-ups em rostos estáticos dos personagens em cores saturadas.",
+    "Inserir texturas de colagem em papel recortado e sobreposições fotográficas rústicas para simbolizar ruminação mental.",
+    "Acelerar drasticamente o corte de cenas e multiplicar quadros em grid (mosaico) durante o ápice do pré-refrão.",
+    "Apresentar a tipografia do título com fontes manuscritas em cores neon contrastantes sobre fundos escuros texturizados."
+  ]
+}

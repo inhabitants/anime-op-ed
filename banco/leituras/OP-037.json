@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem transita entre o cotidiano nostálgico e combates dinâmicos de alta velocidade, revelando um mundo onde laços profundos enfrentam rupturas inevitáveis. O contraste visual entre tons pastel diurnos e o azul profundo da noite pontua o conflito dramático central dos personagens.",
+  "regras": [
+    "Iniciar com transição de objetos líquidos em close estourando em cores monocromáticas antes do primeiro corte do elenco.",
+    "Intercalar caminhadas lineares em contra-luz com takes verticais de queda em câmera rápida para estabelecer tensão.",
+    "Usar split-screen com recortes em papel colado para contrapor momentos de calmaria escolar e ação frenética.",
+    "Sincronizar a explosão de efeitos elementares (água ou luz) exatamente na transição para o refrão principal.",
+    "Finalizar a sequência com um take estático e iluminado por pôr do sol em contraluz após a calmaria dos créditos."
+  ]
+}

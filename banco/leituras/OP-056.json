@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "naturalista",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "final",
+    "papel_elenco": "solo"
+  },
+  "tese": "A montagem constrói a atmosfera de um anti-herói melancólico através de planos estáticos urbanos e da repetição obsessiva de uma peça de jogo em close-extreme. O ritmo visual transita de ambientes isolados para paisagens noturnas iluminadas, sugerindo tensão psicológica interna.",
+  "regras": [
+    "Iniciar com close-up de um objeto central em fundo neutro antes de revelar o personagem",
+    "Utilizar transições de rima visual conectando a forma de elementos cotidianos à narrativa",
+    "Alternar planos de caminhada em ruas desertas com cartazes urbanos estroboscópicos no refrão",
+    "Manter paleta de cores terrosa e dessaturada nas cenas diurnas e neon saturado nas noturnas",
+    "Concluir a sequência com o mesmo objeto inicial sendo manipulado de forma decisiva"
+  ]
+}

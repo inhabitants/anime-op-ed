@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "3d",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem justapõe paisagens surreais e violência intensa para estabelecer um mundo de contraste entre beleza letal e sobrevivência implacável. O fluxo visual acelera drasticamente nos refrões, traduzindo o desespero e a urgência dos combates.",
+  "regras": [
+    "Iniciar a abertura com um close dramático do protagonista estático antes de transições rápidas de fogo e destruição.",
+    "Utilizar cortes rítmicos na percussão para revelar membros do elenco em poses estáticas contra fundos de luz natural.",
+    "Inserir texturas tridimensionais abstratas e elementos oníricos entre as sequências de combate aceleradas.",
+    "Aumentar a densidade de cortes e a saturação de cores vibrantes na seção de pré-refrão para gerar tensão progressiva.",
+    "Posicionar o logotipo do título sobre uma cena de grande escala e fumaça densa logo após a transição do refrão inicial."
+  ]
+}

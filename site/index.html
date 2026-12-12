@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aberturas e encerramentos de anime, medidos plano a plano | Sint.fyi</title>
+  <meta name="description" content="158 aberturas e encerramentos de anime medidos quadro a quadro: ritmo de corte, movimento, luz, a tese de cada peça e cinco regras pra levar pra sua." />
+  <link rel="canonical" href="https://www.sapiensinteticos.com/anime" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sapiens Sintéticos" />
+  <meta property="og:title" content="Aberturas e encerramentos de anime, medidos plano a plano" />
+  <meta property="og:description" content="A abertura corta 4 vezes mais que o encerramento. 158 peças com medida, tese e regras." />
+  <meta property="og:url" content="https://www.sapiensinteticos.com/anime" />
+  <meta property="og:image" content="https://www.sapiensinteticos.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="https://www.sapiensinteticos.com/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700&family=Inter:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://i.ytimg.com" />
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="https://www.sapiensinteticos.com" aria-label="Sapiens Sintéticos">
+      <img src="https://www.sapiensinteticos.com/sapiens-sinteticos-logo-minima.png" alt="" width="28" height="28" />
+      <span class="marca-nome">Sint<span>.fyi</span></span>
+    </a>
+    <span class="etiqueta">Banco de anime</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="kicker">Aberturas e encerramentos</p>
+      <h1>A abertura corta, o encerramento respira</h1>
+      <p class="lead" id="lead">&nbsp;</p>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-medida">
+      <h2 id="t-medida">O que a medida mostra</h2>
+      <div class="compara" id="compara"></div>
+      <p class="nota" id="notaCompara"></p>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-custo">
+      <h2 id="t-custo">Quanto de cada uma cabe em IA hoje</h2>
+      <p class="sub" id="subCusto"></p>
+      <div class="custo" id="custo"></div>
+      <ul class="legenda" id="legendaCusto"></ul>
+    </section>
+
+    <section class="bloco" aria-labelledby="t-pecas">
+      <h2 id="t-pecas">As peças</h2>
+      <div class="filtros">
+        <div class="abas" role="tablist">
+          <button data-tipo="" class="ativa" role="tab">Todas</button>
+          <button data-tipo="op" role="tab">Aberturas</button>
+          <button data-tipo="ed" role="tab">Encerramentos</button>
+        </div>
+        <select id="fEscola" aria-label="Escola"><option value="">Toda escola</option></select>
+        <select id="fCusto" aria-label="Cabe em IA como"><option value="">Qualquer produção</option></select>
+        <select id="fOrdem" aria-label="Ordem">
+          <option value="">Ordem do banco</option>
+          <option value="imdb">Nota no IMDb</option>
+          <option value="cortes">Mais planos</option>
+          <option value="novo">Mais novas</option>
+          <option value="antigo">Mais antigas</option>
+        </select>
+        <input id="fBusca" type="search" placeholder="Anime, estúdio, direção" aria-label="Buscar" />
+        <span class="conta" id="conta"></span>
+      </div>
+      <div class="grade" id="grade"></div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Os vídeos tocam do YouTube, no canal de quem publicou.</p>
+    <a href="https://www.sapiensinteticos.com">♥ Feito com Sapiens Sintéticos</a>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitulo">
+    <div class="modal-card">
+      <div class="palco" id="palco"></div>
+      <div class="ficha" id="ficha"></div>
+    </div>
+  </div>
+
+  <script src="app.js?v=1"></script>
+</body>
+</html>

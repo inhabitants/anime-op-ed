@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "alto-contraste-neon",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "comodo-contra-mundo",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "abstrato-simbolico",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "A animação constrói uma atmosfera de isolamento urbano e ruína psicológica através de contrastes cromáticos cortantes e texturas digitais corrompidas. O encerramento funciona como um eco melancólico que reduz a escala da ação para a solidão interior.",
+  "regras": [
+    "Usar paleta restrita de fundo escuro com acentuação estrita em magenta e ciano neon.",
+    "Aplicar sobreposições de glitch digital e artefatos de compressão diretamente sobre os quadros-chave.",
+    "Manter o personagem principal estático ou com movimentação contida em loops curtos enquanto o fundo se desloca.",
+    "Posicionar os créditos tipográficos em caixas de texto com fontes monoespaçadas e interferência visual constante.",
+    "Alternar planos de detalhe em silhueta com momentos de exposição cromática saturada nos momentos de pico musical."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "fantasia-epica",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "naturalista",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "dupla"
+  },
+  "tese": "A montagem justapõe paisagens grandiosas e verticalidade vertiginosa para evidenciar a pequenez dos exploradores frente ao abismo desconhecido. A câmera acompanha o caminhar e a progressão da dupla em ritmo cadenciado que transita entre a calmaria contemplativa e a urgência.",
+  "regras": [
+    "Iniciar com planos detalhe flutuantes de objetos encapsulados que prefiguram o universo",
+    "Intercalar caminhadas em contra-luz com panorâmicas verticais que revelam a imensidão do cenário",
+    "Utilizar transições por cortes secos em momentos de aceleração rítmica antes do refrão",
+    "Manter consistência cromática nos cenários naturais com iluminação suave vinda de cima",
+    "Inserir elementos gráficos de mapas e croquis estáticos para expandir a sensação de expedição"
+  ]
+}

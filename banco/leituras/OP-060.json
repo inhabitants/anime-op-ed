@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "fantasia-epica",
+    "tecnica_base": "3d-hibrido",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "final",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A abertura estabelece um conflito épico espacial por meio de panorâmicas grandiosas e confrontos estratégicos entre facções oponentes. A alternância entre naves em movimento e retratos formais dos líderes constrói um universo militar disciplinado e imponente.",
+  "regras": [
+    "Iniciar com transição de objetos celestes em escala gigantesca pontuados por fumaça estilizada em cel-shading.",
+    "Alternar planos de conjunto de frotas espaciais com closes estáticos de retratos de personagens em ambientes iluminados.",
+    "Utilizar travellings laterais rápidos em corredores e uniformes para conferir dinamismo a cenas de exposição de elenco.",
+    "Acelerar o ritmo de corte progressivamente no pré-refrão integrando explosões e efeitos de luz estroboscópica.",
+    "Apresentar o logotipo do título de forma isolada e limpa sobre fundo escuro nos segundos finais."
+  ]
+}

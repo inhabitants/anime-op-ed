@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "silhueta-chapada",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento utiliza recortes estáticos e vinhetas focadas nos personagens principais para restabelecer a intimidade da equipe após a tensão do episódio. A alternância entre silhuetas e cenas coloridas reforça o contraste entre o mistério da jornada e a camaradagem.",
+  "regras": [
+    "Iniciar o encerramento com silhuetas chapadas antes da revelação dos personagens em cel padrão.",
+    "Alternar fundos de iluminação rítmica em looping para apresentar o elenco em vinhetas individuais.",
+    "Inserir planos abertos de locação estática com animação contida em segundo plano.",
+    "Utilizar transições por cortes secos em sincronia exata com a batida da trilha sonora.",
+    "Manter a paleta de cores dividida por seções temáticas, variando do monocromático ao vibrante."
+  ]
+}

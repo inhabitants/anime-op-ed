@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "slice-of-life",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "comodo-contra-mundo",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói uma atmosfera melancólica e introspectiva ao contrapor a rotina escolar vazia com fragmentos de memórias e conexões humanas perdidas. A direção aposta em planos estáticos e paleta contida para gerar um respiro reflexivo após a tensão do episódio.",
+  "regras": [
+    "Manter fundo e cenário principal estáticos enquanto pequenos elementos visuais ciclam em loop moderado.",
+    "Utilizar paleta de cores restrita a três tons dominantes para unificar visualmente o encerramento.",
+    "Posicionar os créditos em faixas discretas integradas ao ambiente sem sobrepor o ponto focal da cena.",
+    "Aplicar cortes secos e transições geométricas para pontuar passagens entre vinhetas cotidianas.",
+    "Privilegiar enquadramentos simétricos e planos gerais que isolam a figura humana no espaço."
+  ]
+}

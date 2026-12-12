@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "inversao-fundo",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "abertura-seca",
+    "papel_elenco": "solo"
+  },
+  "tese": "A abertura transmite a sensação de isolamento e fragmentação da realidade através de interferências digitais e repetições visuais. A identidade da protagonista se dissolve em múltiplos monitores e texturas estáticas, reforçando um clima de vigilância e alienação.",
+  "regras": [
+    "Sobrepor ruído de tela (scanline e interferência VHS) sobre cenas cotidianas para denotar instabilidade mental.",
+    "Utilizar fundos monocromáticos intensos com inversão cromática em momentos de tensão.",
+    "Intercalar closes estáticos de olhos com panorâmicas rápidas e descontextualizadas de corvos.",
+    "Empregar tipografia glitch neon piscando brevemente no centro da tela sem fundo sólido.",
+    "Manter a figura central estática ou em marcha lenta enquanto o ambiente ao redor sofre cortes abruptos."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "dupla"
+  },
+  "tese": "A montagem justapõe um mundo exterior vasto, arruinado e melancólico à intimidade da dupla protagonista em constante movimento. A jornada é retratada como uma exploração persistente de paisagens distópicas sob céus expressivos.",
+  "regras": [
+    "Usar cortes dinâmicos com sobreposição de elementos textuais e gráficos rabiscados sobre a cena",
+    "Alternar planos abertos contemplativos de cidades em ruínas com close-ups em movimento acelerado",
+    "Aplicar viradas de paleta de cores drásticas entre o azulado melancólico e o vermelho crepuscular nas transições de seção",
+    "Inserir elementos de colagem mista com fotografias e texturas rústicas em momentos de clímax visual",
+    "Manter o enquadramento focado na dupla em deslocamento contínuo para enfatizar a escala do ambiente"
+  ]
+}

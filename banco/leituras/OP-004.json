@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-10",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "3d",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "freia",
+    "entrada_titulo": "final",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "Expõe a banalidade do horror e a carência de afeto numa grande colagem cinematográfica cínica, onde violência extrema e rotina trivial dividem o mesmo peso.",
+  "regras": [
+    "Desacelerar drasticamente no pré-refrão (10 a 15s de planos íntimos e luz difusa) pra fazer o refrão parecer mais rápido por contraste.",
+    "Unir cenários desconexos por continuidade de vetor de movimento (motion vector matching).",
+    "Inserir um plano de 1 a 2s com câmera travada e simetria rígida no meio da ação hiperativa pra recalibrar o olho.",
+    "Cortar em notas sincopadas e congelar o movimento no silêncio imediatamente antes do drop.",
+    "Encerrar em corte seco pra cartela minimalista estática no vácuo acústico da última batida."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A abertura contrasta a melancolia urbana com a brutalidade do combate sobrenatural através de cortes rápidos e transições espaciais fluidas. O design visual transita entre tons frios de solidão e explosões cromáticas de energia durante as sequências de ação.",
+  "regras": [
+    "Iniciar com um plano estático imersivo do protagonista isolado antes de acelerar o ritmo com tomadas aéreas e urbanas.",
+    "Utilizar elementos gráficos texturizados sobre mapas noturnos para introduzir o título com contraste tipográfico marcante.",
+    "Apresentar o elenco de personagens secundários em vinhetas individuais com movimentos dinâmicos de câmera.",
+    "Acelerar a montagem progressivamente no pré-refrão usando transições de zoom rápido em lentes cinemáticas.",
+    "Concluir o clímax da ação com uma elipse temporal que retorna ao plano inicial do protagonista em estado contemplativo."
+  ]
+}

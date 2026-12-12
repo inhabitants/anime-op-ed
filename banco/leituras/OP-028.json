@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "estilizado-retro",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "alto-contraste-neon",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "espelho-dupla",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "dupla"
+  },
+  "tese": "A montagem justapõe recortes de mangá em hachura com hibridismo 3D estilizado, simbolizando a eterna dualidade e o conflito inevitável entre os rivais principais. O ritmo frenético de cortes e a paleta de alto contraste reforçam a atmosfera de tragédia iminente e destino cruzado.",
+  "regras": [
+    "Intercalar hachuras grossas de estilo mangá tradicional com pintura cel-shaded a cada mudança de verso",
+    "Manter transições dinâmicas baseadas em sobreposição de painéis impressos com glitch rítmico",
+    "Usar zooms rápidos em close-ups faciais intensificados por linhas de velocidade tradicionais",
+    "Aplicar color grading de tom sutilmente desbotado em tons terrosos que explodem para cores primárias saturadas nos momentos de ápice",
+    "Inserir frames congelados com tipografia gritante em hachuras vermelhas nos pontos de forte virada rítmica"
+  ]
+}

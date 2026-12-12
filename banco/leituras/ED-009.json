@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "abstrato-simbolico",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "micro-historia"
+  },
+  "tese": "O encerramento constrói uma atmosfera geométrica e obsessiva através da proliferação de plantas arquiteturais que se expandem. A estética traduz o aprisionamento mental em um ciclo constante de confinamento e expansão espacial.",
+  "regras": [
+    "Usar plantas arquiteturais minimalistas em 2D chapado como elemento visual central",
+    "Variar a paleta de cores por seção rítmica correspondente à música",
+    "Integrar a tipografia diretamente nos planos geométricos em movimento",
+    "Aplicar loops de multiplicação e redimensionamento de cômodos em 2s",
+    "Manter a câmera contida focada no centro do quadro com transições de escala"
+  ]
+}

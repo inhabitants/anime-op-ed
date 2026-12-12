@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "acao-pesada",
+    "dispositivo_ed": "colagem-grafica",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "Este encerramento confronta a visceralidade caótica da narrativa com uma estética de colagem pop e ruído analógico. Ele cria uma transição agressiva entre o horror e o ritmo cotidiano dos personagens.",
+  "regras": [
+    "Alternar trechos de animação fluida tradicional com texturas de recortes e interferências de glitch digital",
+    "Manter fundo predominantemente monocromático em tons quentes pontuados por silhuetas de alto contraste",
+    "Posicionar os créditos tipográficos em faixas inferiores com fontes serifadas e rústicas de alto impacto",
+    "Utilizar transições rápidas baseadas em cortes secos rítmicos sincronizados com a batida da trilha",
+    "Alternar planos estáticos de personagens isolados com sequências dinâmicas de movimento contínuo em loop"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "vinheta-cotidiano",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói um respiro introspectivo e melancólico através de planos fixos e paleta suave. Ele contrasta com a tensão do episódio ao focar na solidão e nas expressões contidas dos personagens.",
+  "regras": [
+    "Manter a câmera estática ou com mínimos movimentos de pan para privilegiar a atmosfera contemplativa.",
+    "Utilizar paleta de cores consistente e desaturada para unificar as vinhetas dos personagens.",
+    "Inserir os créditos de forma discreta na lateral ou em áreas de respiro do quadro.",
+    "Focar em expressões faciais estáticas intercaladas com transições suaves de fade.",
+    "Evitar cenas de ação complexas, priorizando o ritmo lento típico de encerramentos focados em personagens."
+  ]
+}

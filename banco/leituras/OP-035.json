@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "solo"
+  },
+  "tese": "A montagem intercala recortes oníricos e transições rápidas para borrar a linha entre a realidade urbana e o delírio subconsciente. O uso constante de reflexos, duplicações e objetos recurrentes traduz visualmente uma jornada de invasão e fragmentação psicológica.",
+  "regras": [
+    "Iniciar a sequência com a manipulação manual de um objeto que serve como eixo de transição para o espaço onírico.",
+    "Sobrepor letreiros tipográficos em neon azul diretamente sobre superfícies em movimento contínuo da cidade.",
+    "Utilizar multiplicações de quadro e reflexos em espelhos para evidenciar instabilidade de identidade.",
+    "Acelerar o ritmo de corte progressivamente na transição para o refrão, combinando travellings laterais rápidos.",
+    "Manter a paleta de cores baseada em tons noturnos quentes e frios contrastantes com iluminação focal."
+  ]
+}

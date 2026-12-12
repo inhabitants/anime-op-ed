@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "colagem-grafica",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento constrói uma atmosfera de luto e investigação ao fragmentar retratos de personagens sobre vidro estilhaçado. A narrativa visual utiliza a trajetória de uma cápsula de bala para conectar as memórias e o destino trágico do elenco.",
+  "regras": [
+    "Utilizar um objeto único em movimento macro como fio condutor de toda a sequência",
+    "Fragmentar a superfície de fundo em múltiplos planos geométricos estilo vidro quebrado",
+    "Posicionar os créditos tipográficos diretamente sobre as superfícies estáticas em cena",
+    "Manter paleta de cinzas e tons neutros com iluminação direcional de baixo contraste",
+    "Fechar o encerramento com o repouso final do objeto metálico sobre o cenário danificado"
+  ]
+}

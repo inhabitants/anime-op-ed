@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "alto-contraste-neon",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "abertura-seca",
+    "papel_elenco": "solo"
+  },
+  "tese": "A abertura transmite o sufocamento urbano e o desespero psicológico de um protagonista cercado por apostas de risco e regras opressoras. O uso constante de texturas de raio-X e cartas reforça a atmosfera de paranoia e sobrevivência extrema.",
+  "regras": [
+    "Usar texturas de raio-X superpostas a elementos gráficos e objetos rotativos no início para criar tensão imediata.",
+    "Alternar planos fixos de solidão com corridas dinâmicas em grupo para simbolizar a fuga e o cerco.",
+    "Empregar transições rápidas baseadas em formas circulares ou espirais focadas nas mãos dos personagens.",
+    "Conectar cortes rítmicos secos a expressões faciais de desespero máximo em close-up.",
+    "Finalizar blocos de ação com silhuetas chapadas e tipografia tipográfica impactante."
+  ]
+}

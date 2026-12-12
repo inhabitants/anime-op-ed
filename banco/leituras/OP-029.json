@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "O estilo visual caótico e dinâmico traduz a mente criativa e acelerada dos criadores de mangá amadores. A montagem em colagem e as cores vibrantes transmitem improviso, energia juvenil e paixão desenfreada pelo processo de produção artística.",
+  "regras": [
+    "Usar fundos monocromáticos chapados com texturas de bolinhas ou losangos em cores complementares altamente contrastantes por cena.",
+    "Alternar planos estáticos de personagens com recortes em mosaico dinâmico de objetos e ícones do cotidiano.",
+    "Aplicar deformações geométricas extremas nos rostos e corpos em momentos de impacto cômico ou dramático.",
+    "Centralizar a tipografia do título com caracteres grossos amarelados acompanhados de explosões em flash de luz.",
+    "Empregar transições em zoom radial acelerado simulando um túnel de objetos flutuantes em rotação constante."
+  ]
+}

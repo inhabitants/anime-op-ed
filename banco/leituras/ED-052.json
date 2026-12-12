@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "sombria",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "alto-contraste-neon",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "still-em-2s",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento constrói uma galeria estática de retratos urbanos e individuais, enfatizando o isolamento e o perfil técnico de cada operador. A atmosfera mantém a sobriedade neo-noir da série através de recortes visuais minimalistas.",
+  "regras": [
+    "Uso de vinhetas estáticas ou com movimentos contidos mantidas por dois segundos por corte.",
+    "Paleta de cores noturna com predomínio de cinzas, pretos e acentuação de neon em pontos focais.",
+    "Divisão da tela em áreas dedicadas a cartões visuais e faixas verticais fixas para créditos.",
+    "Ausência de transições complexas, priorizando o corte seco sincronizado ao andamento do áudio.",
+    "Composição de personagens isolados em ambientes urbanos para reforçar o distanciamento dramático."
+  ]
+}

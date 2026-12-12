@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "fantasia-epica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "abertura-seca",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A abertura transmite uma atmosfera de guerra implacável e saga histórica por meio de batalhas em larga escala e progressão dramática. A montagem alterna combates dinâmicos com momentos de contemplação, definindo a jornada de sobrevivência do protagonista.",
+  "regras": [
+    "Iniciar com planos gerais de navegação marítima e cenários naturais sob clima adverso.",
+    "Alternar cortes rápidos de coreografias de combate corporal com armas brancas.",
+    "Inserir flashbacks expressivos ou visões místicas intercalados por transições de flash de luz.",
+    "Graduar a intensidade do movimento de câmera e da densidade de personagens proporcionalmente ao ritmo da faixa.",
+    "Encerrar com um plano estático dramático e tipografia metálica impactante sobre fundo cósmico."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-10",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "inversao-fundo",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "freia",
+    "entrada_titulo": "parada-musical",
+    "papel_elenco": "dupla"
+  },
+  "tese": "Um mundo onde biologia humana e dados cibernéticos se fundem em parâmetros frios, deixando os protagonistas suspensos num abismo moral definidos pela arma que empunham.",
+  "regras": [
+    "Segurar fundo escuro na intro/verso e inverter instantaneamente pra branco superexposto no primeiro tempo do refrão.",
+    "Criar rima formal micro-macro ligando formas circulares no centro da tela (célula, boca de cano, pupila).",
+    "Aproveitar a inércia vetorial de um gesto saindo de um lado do quadro pra abrir o plano seguinte na mesma direção.",
+    "Manter 80%+ da peça em P&B/cinza e travar uma única cor neon (ciano) pra um tipo específico de informação.",
+    "Estender um plano único em câmera lenta por 3 a 4s na pausa pré-refrão pra multiplicar o impacto do primeiro corte seco."
+  ]
+}

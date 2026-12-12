@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "still-em-2s",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói uma atmosfera melancólica e introspectiva através de vinhetas estáticas pontuadas por chuva e solidão. A paleta dessorada com ponto focal vermelho desacelera o ritmo após a tensão do episódio.",
+  "regras": [
+    "Manter fundo monocromático em tons frios de azul-cinza com único elemento em tom vibrante",
+    "Utilizar planos estáticos ou com lentíssimo pan horizontal simulando galeria fotográfica",
+    "Posicionar os créditos tipográficos de forma centralizada ou alinhada em faixa inferior estática",
+    "Aplicar texturas granulosas sobre o traço tradicional para reforçar a atmosfera nostálgica",
+    "Alternar retratos de personagens isolados com cenários urbanos chuvosos sem transições complexas"
+  ]
+}

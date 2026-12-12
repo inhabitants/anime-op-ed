@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "comodo-contra-mundo",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "abertura-seca",
+    "papel_elenco": "dupla"
+  },
+  "tese": "A abertura traduz a claustrofobia urbana e o isolamento crônico por meio de linhas vetoriais monocromáticas sobre fundos pastéis e texturas de glitch. A montagem fragmentada expõe o confinamento do indivíduo em um labirinto mental e espacial intransponível.",
+  "regras": [
+    "Sobrepor linhas de contorno vetorizadas sem preenchimento sobre fundos texturizados com ruído de scanline analógico",
+    "Manter o personagem principal estático em cenários internos claustrofóbicos enquanto figuras secundárias transitam em loop fora do seu campo visual",
+    "Utilizar transições de corte seco associadas a falhas visuais digitais para marcar a aceleração rítmica antes do refrão",
+    "Empregar paletas de tons pastéis desaturados com baixo contraste geral para transmitir apatia e tédio cotidiano",
+    "Posicionar o espectrograma ou waveform musical integrado diretamente na composição gráfica como elemento cênico fixo"
+  ]
+}

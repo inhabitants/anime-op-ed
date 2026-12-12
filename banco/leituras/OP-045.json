@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "pop-comedia",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "parada-musical",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A alternância constante entre estéticas visuais contrastantes expõe a ironia e a farsa de uma família construída sobre segredos inconciliáveis. A montagem justapõe o cotidiano pastel com irrupções dinâmicas de ação secreta.",
+  "regras": [
+    "Alternar texturas de fundo simulando papel artesanal e colagem mista em cada transição de verso.",
+    "Utilizar vinhetas estáticas de deslocamento lateral contínuo para apresentar personagens em loop coreografado.",
+    "Inserir cortes secos de alto contraste em preto e branco com acentos em vermelho para pontuar cenas de combate.",
+    "Variar a paleta de cores dominante por seção musical, transitando de tons pastéis a blocos saturados de cor chapada.",
+    "Posicionar a tipografia do título sobre fundo monocromático em tipografia de impacto com recortes geométricos."
+  ]
+}

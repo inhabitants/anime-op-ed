@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "colagem",
+    "fio_condutor": "objeto-viajante",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "final",
+    "papel_elenco": "dupla"
+  },
+  "tese": "A abertura comunica um mundo de crime urbano violento e transações sombrias através de recortes de jornal, notas de dinheiro manchadas e armas detalhadas. A montagem cruza elementos gráficos de colagem com a ação explosiva dos personagens principais.",
+  "regras": [
+    "Sobrepor texturas de jornais e dinheiro amassado como fundo de transições rápidas",
+    "Alternar planos macro de detalhes de armas com close-ups estáticos de personagens",
+    "Usar paleta monocromática em tons frios com acentos abruptos em vermelho sangue",
+    "Inserir sequências de cortes secos sincronizados diretamente com o ritmo percussivo",
+    "Apresentar tipografia do título com alto contraste e granulação pesada no fecho"
+  ]
+}

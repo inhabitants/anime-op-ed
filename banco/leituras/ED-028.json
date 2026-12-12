@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "3d-hibrido",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "rima-de-forma",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "acao-pesada",
+    "dispositivo_ed": "abstrato-simbolico",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento estabelece um tom melancólico e abstrato através de uma estética monocromática minimalista. A câmera contida e o uso de glitch reforçam a desorientação e a urgência temática.",
+  "regras": [
+    "Manter paleta monocromática com variações sutis de cinza para foco atmosférico",
+    "Aplicar elementos de glitch e scanline para transições e rupturas visuais",
+    "Utilizar câmera predominantemente estática ou com movimentos lineares lentos",
+    "Integrar tipografia de créditos diretamente na geometria e superfícies da cena 3D",
+    "Empregar loops de caminhada e objetos em suspensão para criar ritmo hipnótico"
+  ]
+}

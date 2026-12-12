@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "slice-of-life",
+    "tecnica_base": "cel-flat-claro",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "comodo-contra-mundo",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "still-em-2s",
+    "integracao_creditos": "lateral-fixa",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento constrói uma atmosfera intimista e acolhedora, prolongando a sensação de recolhimento e introspecção da personagem.",
+  "regras": [
+    "Manter o plano estático principal com animação limitada apenas em micro-ações corporais em 2s",
+    "Utilizar paleta de cores restrita com fundo cinza neutro em contraste com tons pastéis no personagem",
+    "Posicionar a área de onda sonora e créditos sobre bloco gráfico lateral sem sobrepor o foco central",
+    "Aplicar texturas sutis de ruído ou grain digital fixas sobre o cel para quebrar a esterilidade do vetor",
+    "Garantir transição limpa para tela preta no fechamento com fade out suave no áudio e vídeo"
+  ]
+}

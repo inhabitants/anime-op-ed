@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem rápida sobreposta a reflexos oculares e distorções cromáticas expõe uma dualidade profunda entre persona pública e trauma íntimo. A transição abrupta de paletas reflete a instabilidade emocional e os segredos guardados pelos personagens.",
+  "regras": [
+    "Sobrepor elementos gráficos e texturas de scanline diretamente sobre os olhos dos personagens para simbolizar ilusão",
+    "Usar cortes acelerados baseados no batedor de áudio durante a transição para o pré-refrão",
+    "Variar a paleta de cores primárias por seção para marcar shifts narrativos de tom",
+    "Inserir silhuetas estáticas e traços em rascunho branco sobre fundo preto para momentos de conflito interno",
+    "Posicionar o logotipo com tipografia pesada cortando uma cena de ação no meio da música"
+  ]
+}

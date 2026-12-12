@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "psicologica",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "espelho-dupla",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "abstrato-simbolico",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento constrói uma atmosfera de isolamento psicológico e dualidade moral após o episódio. A rigidez visual e o contraste dramático intensificam a tensão e a introspecção.",
+  "regras": [
+    "Usar paleta monocromática com acentuação cromática estrita em elementos-chave",
+    "Manter a câmera contida em planos fixos ou movimentos lentos de rotação e zoom",
+    "Aplicar ruído de película ou glitch de scanline em transições abruptas",
+    "Empregar contrastes severos de luz e sombra (chiaroscuro) para definir recortes de personagem",
+    "Integrar créditos tipográficos em faixa inferior com tratamento gráfico rústico"
+  ]
+}

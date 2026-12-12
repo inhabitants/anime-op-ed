@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "xerox-hachura",
+    "fio_condutor": "reflexo-identidade",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "colagem-grafica",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "contraste-tonal"
+  },
+  "tese": "O encerramento constrói uma dualidade dramática entre duas figuras opostas por meio de colagens tipográficas e texturas de fanzine. A paleta restrita e o ritmo contido reforçam a intimidade emocional e o desabafo pessoal.",
+  "regras": [
+    "Sobrepor fontes tipográficas variadas com texturas de xerox e hachura como plano de fundo fixo",
+    "Manter a paleta de cores travada em no máximo três tons dominantes por cena",
+    "Integrar nomes de créditos e cargos tipografados diretamente dentro da composição gráfica do cenário",
+    "Utilizar movimentos de câmera contidos, privilegiando still-frames e cortes secos de ritmo cadenciado",
+    "Inserir recortes fotográficos ou elementos gráficos texturizados sobre desenhos de linha preta"
+  ]
+}

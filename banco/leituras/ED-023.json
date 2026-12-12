@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "fantasia-epica",
+    "tecnica_base": "aquarela-nanquim",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "xerox-hachura",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "still-e-pan",
+    "custo_producao_ia": "still-camada",
+    "dispositivo_ed": "livro-ilustrado",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "micro-historia"
+  },
+  "tese": "O encerramento constrói uma atmosfera de crônica histórica trágica, simulando manuscritos antigos para contar uma jornada épica contida. A direção utiliza estética de pergaminho manchado para contrapor o peso da narrativa do episódio com um tom documental místico.",
+  "regras": [
+    "Manter paleta monocrômica acentuada com tons de sépia, marrom envelhecido e texturas de papel antigo em todos os planos.",
+    "Utilizar animação restrita em stills ilustrados com leves movimentos de câmera em pan e zoom lento.",
+    "Integrar os créditos tipográficos diretamente nas margens, texturas ou molduras do cenário simulando iluminuras medievais.",
+    "Inserir transições entre cenas através de vinhetas de luz queimada, manchas de desgaste de filme ou rasgos na película.",
+    "Aplicar hachuras densas e contornos em tinta escura para dar aspecto de xilogravura tradicional aos personagens e cenários."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "shonen-acao",
+    "tecnica_base": "cel-padrao",
+    "paleta_regra": "por-secao",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "acao-grande-sakuga",
+    "custo_producao_ia": "acao-pesada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "sobre-acao",
+    "papel_elenco": "dupla"
+  },
+  "tese": "A montagem constrói uma narrativa épica de superação e perdas através de transições dinâmicas entre combates e memórias afetivas. A direção visual contrapõe tons quentes de fogo e frios de magia para evidenciar o peso moral das escolhas dos personagens.",
+  "regras": [
+    "Iniciar com plano estático de símbolos mágicos ou alquímicos antes da primeira batida forte",
+    "Alternar planos fechados de expressões faciais determinadas com planos abertos de corrida em cenários naturais",
+    "Inserir cortes rápidos em flash de batalhas usando alto contraste de cores primárias no pré-refrão",
+    "Exibir a tipografia do título integrada sobre cenas de ação intensa em andamento",
+    "Concluir a sequência com silhuetas dos protagonistas contra um horizonte iluminado pelo pôr do sol"
+  ]
+}

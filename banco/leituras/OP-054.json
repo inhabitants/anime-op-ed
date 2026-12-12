@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "experimental",
+    "tecnica_base": "colagem-mista",
+    "paleta_regra": "3-tons-travados",
+    "quebra_tecnica": "glitch-scanline",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "still-camada",
+    "curva_pre_refrao": "acelera",
+    "entrada_titulo": "abertura-seca",
+    "papel_elenco": "grupo-coral"
+  },
+  "tese": "A montagem industrial e fragmentada constrói um ambiente opressivo de decadência urbana e despersonalização. A transição acelerada entre silhuetas e texturas metálicas transmite tensão psicológica e fragmentação identitária.",
+  "regras": [
+    "Sobrepor texturas de ruído analógico e scanlines em camadas semitransparentes sobre os quadros",
+    "Utilizar transições rápidas em flash com inversão de cores e alto contraste",
+    "Alternar planos estáticos de calçados e pés em movimento repetitivo de marcha",
+    "Inserir tipografia de créditos em caixa alta com efeito de falha ou interferência de sinal",
+    "Manter paleta predominantemente dessaturada com acentos pontuais de luz ou fogo"
+  ]
+}

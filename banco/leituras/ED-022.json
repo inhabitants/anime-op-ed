@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "lapis-giz",
+    "paleta_regra": "monocromia-acento",
+    "quebra_tecnica": "esboco-cru",
+    "fio_condutor": "vinhetas-soltas",
+    "motor_movimento": "corpo-contido",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "livro-ilustrado",
+    "integracao_creditos": "faixa-inferior",
+    "funcao_pos_ep": "foco-personagem"
+  },
+  "tese": "O encerramento constrói uma atmosfera intimista e nostálgica, simulando ilustrações rústicas em carvão que refletem a interioridade e as lembranças fragmentadas da protagonista após a tensão do episódio. A direção aposta em texturas orgânicas e transições suaves para desacelerar o ritmo dramático.",
+  "regras": [
+    "Manter paleta monocromática com uso restrito de cor em elementos de forte apelo emocional",
+    "Utilizar texturas de giz, grafite ou nanquim em camadas sobrepostas para simular páginas de um diário ilustrado",
+    "Limitar a movimentação de câmera a pans lentos e zooms suaves para priorizar a contemplação",
+    "Aplicar animação predominantemente em 3s ou 2s para reforçar o tom melancólico e artesanal",
+    "Posicionar os créditos de forma discreta na faixa inferior sem competir visualmente com o traço principal"
+  ]
+}

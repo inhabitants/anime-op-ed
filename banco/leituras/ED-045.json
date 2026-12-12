@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-12-11",
+  "rotulo": {
+    "escola": "melancolica",
+    "tecnica_base": "aquarela-nanquim",
+    "paleta_regra": "pastel-continuo",
+    "quebra_tecnica": "nenhuma",
+    "fio_condutor": "jornada-linear",
+    "motor_movimento": "camera-ambiente-koda",
+    "custo_producao_ia": "takes-calmos-koda",
+    "dispositivo_ed": "panoramica-continua",
+    "integracao_creditos": "integrado-na-cena",
+    "funcao_pos_ep": "respiro"
+  },
+  "tese": "O encerramento constrói uma atmosfera de calmaria melancólica e introspecção através de texturas manuais suaves e cenários contemplativos em tons pastéis. A cadência lenta convida o espectador a desacelerar após o clímax do episódio.",
+  "regras": [
+    "Utilizar traço de nanquim irregular combinado a lavados suaves de aquarela em tons pastéis.",
+    "Manter a câmera em movimento panorâmico lento e contínuo, simulando um deslocamento por trilhos ou estradas.",
+    "Inserir elementos da natureza, como aves em voo, com animação reduzida em ciclos espaçados.",
+    "Aplicar texturas de papel de fundo estáticas para reforçar o aspecto de livro de ilustrações.",
+    "Integrar a tipografia dos créditos diretamente aos planos de fundo com transparência e fade sutil."
+  ]
+}
